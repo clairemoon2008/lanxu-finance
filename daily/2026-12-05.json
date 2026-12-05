@@ -1,0 +1,396 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T09:00:00+08:00",
+  "status": "published",
+  "headline": "香港家族办公室活跃度上升，阿联酋自由区税制与新加坡贸易议题受关注",
+  "summary": "本期情报覆盖香港家族办公室的交易与招聘、阿联酋自由区税制与转让定价合规、新加坡贸易与外商直接投资，以及卡塔尔投资与加纳—海湾关系等议题。",
+  "metrics": {
+    "totalStories": 18,
+    "regionCounts": {
+      "香港": 12,
+      "新加坡": 2,
+      "阿联酋": 3,
+      "海湾国家": 1
+    },
+    "topicCounts": {
+      "经济政策": 7,
+      "税务与自由区": 3,
+      "主权基金": 4,
+      "贸易与物流": 3,
+      "资本市场": 1
+    },
+    "averageScore": 68.3,
+    "highestScore": 81,
+    "highScoreCount": 8,
+    "articles": 18,
+    "regions": 4,
+    "hotspots": 4
+  },
+  "topStories": [
+    {
+      "title": "政策简报：加纳2027年“新经济”预算有望成为卡塔尔投资门户，并强化加纳—海湾关系",
+      "titleZh": "政策简报：加纳2027年“新经济”预算有望成为卡塔尔投资门户，并强化加纳—海湾关系",
+      "originalTitle": "Policy Brief: Ghana's 2027 \"New Economy\" budget as gateway for Qatari investment, stronger Ghana-Gulf ties",
+      "region": "海湾国家",
+      "topic": "主权基金",
+      "source": "Modern Ghana",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcGFzR09TLXNIa1BRbWtSSUxCMkNyaXZ4enhmYXFEUjNsX3VIVDhmTHFaT18tSURzVTZsTXJLS0tzU2dNZWRwUENGYXZfZURia05TaE9iajhVZktsMmtZWFRUN3B2MnlrRVVOZk96eXJRMURaeDgyWU9MV2toZ3JfYlpuZGttRTdkVmlFeVh2X0dzamfSAZMBQVVfeXFMUHBhc0dPUy1zSGtQUW1rUklMQjJDcml2eHp4ZmFxRFIzbF91SFQ4ZkxxWk9fLUlEc1U2bE1yS0tLc1NnTWVkcFBDRmF2X2VEYmtOU2hPYmo4VWZLbDJrWVhUVDdwdjJ5a0VVTmZPenlyUTFEWng4MllPTFdraGdyX2JabmRrbUU3ZFZpRXlYdl9Hc2pn?oc=5",
+      "publishedAt": "2026-11-24T08:00:00+00:00",
+      "summary": "Modern Ghana发布政策简报，讨论加纳2027年“新经济”预算如何作为卡塔尔投资入口，并加强加纳与海湾国家的关系。",
+      "summaryZh": "Modern Ghana发布政策简报，讨论加纳2027年“新经济”预算如何作为卡塔尔投资入口，并加强加纳与海湾国家的关系。",
+      "originalSummary": "Policy Brief: Ghana's 2027 \"New Economy\" budget as gateway for Qatari investment, stronger Ghana-Gulf ties Modern Ghana",
+      "impact": "对关注海湾主权资本与非洲市场连接的投资人具有参考价值，需跟踪预算细则与卡塔尔投资落地情况。",
+      "impactZh": "对关注海湾主权资本与非洲市场连接的投资人具有参考价值，需跟踪预算细则与卡塔尔投资落地情况。",
+      "score": 81
+    },
+    {
+      "title": "香港家族办公室成为交易与招聘热点",
+      "titleZh": "香港家族办公室成为交易与招聘热点",
+      "originalTitle": "Hong Kong’s Family Offices Emerge as Hotbed for Deals, Hiring",
+      "region": "香港",
+      "topic": "经济政策",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeGwxbTdCNmFycHYtX21LRHN1Y0ZfU3NEYXdKb0p6NHA5Rml5dmxpV3VtZTBkYlVXWGVaTjBNWUFwcW9sdmRRSE5TQmZrV1VnbHRUcy15bUpXWUZ0cndycE1pdnVjMG01WFFsM3gwR3ZqS21LejFWMl9XaWtsUFhDWjNENWJpSWNZUVJPd3Rwa0VScnJRb08tNGZsX0JGOEtGbHhGbkZKTWJaM1pHeFhvM2ZSbXhnOG9oQ3l4Zg?oc=5",
+      "publishedAt": "2026-12-02T04:58:00+00:00",
+      "summary": "彭博报道，香港家族办公室正成为交易与招聘的活跃领域。",
+      "summaryZh": "彭博报道，香港家族办公室正成为交易与招聘的活跃领域。",
+      "originalSummary": "Hong Kong’s Family Offices Emerge as Hotbed for Deals, Hiring Bloomberg.com",
+      "impact": "显示香港家办生态活跃度上升，对财富管理、专业服务和人才流动具有指示意义。",
+      "impactZh": "显示香港家办生态活跃度上升，对财富管理、专业服务和人才流动具有指示意义。",
+      "score": 78
+    },
+    {
+      "title": "视频：香港家族办公室正在如何改变",
+      "titleZh": "视频：香港家族办公室正在如何改变",
+      "originalTitle": "Watch How Hong Kong's Family Offices Are Changing",
+      "region": "香港",
+      "topic": "经济政策",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ0VWc1I3TFM3MWt4MXhudFZhdHotTzlja25SYWFWYi1kWGR5cWtkTWdHdkNGQXl0MXFTSUtJTmN2VDd0Qko5X1RwOHVDQ0tiX2VhLWx2X2JDUGVIcHdXbkVPU1RQQjNKNWlIWTBuUWVOOVlhZWtNUzhPVXNTTlMzSUM4VXJKR1pRRm85X2RmSzZQZnRvNFM5UW93UFlTMlU?oc=5",
+      "publishedAt": "2026-12-02T02:47:37+00:00",
+      "summary": "彭博视频关注香港家族办公室的变化。",
+      "summaryZh": "彭博视频关注香港家族办公室的变化。",
+      "originalSummary": "Watch How Hong Kong's Family Offices Are Changing Bloomberg.com",
+      "impact": "有助于观察香港家办运营模式与市场角色的演变。",
+      "impactZh": "有助于观察香港家办运营模式与市场角色的演变。",
+      "score": 78
+    },
+    {
+      "title": "阿联酋放宽金融自由区限制以提升全球吸引力",
+      "titleZh": "阿联酋放宽金融自由区限制以提升全球吸引力",
+      "originalTitle": "UAE Unshackles Financial Free Zones to Boost Global Appeal",
+      "region": "阿联酋",
+      "topic": "税务与自由区",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSkdlLXVxUkhqbUdkMHNMOGE5RGRSdXFIZTV2RmRzM1B2cU5uQVRPNURQVlFpUlhMUHJhX2xIeWJNTkIyRGxMOVdoSDR5RHd4OGpXSWhMNXhkVzBOdmtHVU82TnpVLWhnTU1PR1drZzVySk5STTlPZHkyMmdGTTJVb2NCSkU2UGhSbmh0UjdIdlYzTjlzMkhxYm9STldxbDk4QnZXUGIwN2t0eE04MjhGd1JPZmVVeUJodGJTVXZB?oc=5",
+      "publishedAt": "2026-12-01T07:06:00+00:00",
+      "summary": "彭博报道，阿联酋放宽金融自由区相关限制，以增强其全球吸引力。",
+      "summaryZh": "彭博报道，阿联酋放宽金融自由区相关限制，以增强其全球吸引力。",
+      "originalSummary": "UAE Unshackles Financial Free Zones to Boost Global Appeal Bloomberg.com",
+      "impact": "可能影响自由区金融活动、机构设立与跨境业务安排，需关注后续监管细则。",
+      "impactZh": "可能影响自由区金融活动、机构设立与跨境业务安排，需关注后续监管细则。",
+      "score": 78
+    },
+    {
+      "title": "香港证监会拟议名称限制：家族办公室与自营投资公司的考量",
+      "titleZh": "香港证监会拟议名称限制：家族办公室与自营投资公司的考量",
+      "originalTitle": "SFC’s Proposed Naming Restrictions: Considerations For Family Offices And Proprietary Investment Companies",
+      "region": "香港",
+      "topic": "主权基金",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbzA4dzhSNW5hQnFZR3RxVmU0aHFTcF9TLVBFalZhT1hCb1QxMll5YUZPdVN2RWxXR3QyT2RtcENGMWI2dFY4MFZDdEZBZ0lCZ0xFNTdhN2RnZUplNUp5RnY5b2VEREs5eVhwVHRYRWR0eTMxR1Nrb0hEeUhMTFFqd2JVVVVsLXphVmVJT3k0Mk14VEhmNnJXcWVLd25mS3oxbFItZTl1YWRKSHdGeVMyQTVvN21TR21laWNPeTliMFBlZ0JjR3lBaXh4ZkhCSS1kVTlLWkloTXFpSzI5ZXlqZ0VkSF84eFBCZVlURUJCY0t5OWZOZ3luak1mSmZXYVNqaGc?oc=5",
+      "publishedAt": "2026-11-30T14:12:44+00:00",
+      "summary": "Legal 500讨论香港证监会拟议的名称限制对家族办公室和自营投资公司的影响。",
+      "summaryZh": "Legal 500讨论香港证监会拟议的名称限制对家族办公室和自营投资公司的影响。",
+      "originalSummary": "SFC’s Proposed Naming Restrictions: Considerations For Family Offices And Proprietary Investment Companies Legal 500",
+      "impact": "若实施，可能影响家办及投资公司的命名与品牌安排，相关机构需关注合规要求。",
+      "impactZh": "若实施，可能影响家办及投资公司的命名与品牌安排，相关机构需关注合规要求。",
+      "score": 71
+    },
+    {
+      "title": "美国对新加坡有330亿美元贸易顺差，特朗普为何仍以更高关税针对新加坡？",
+      "titleZh": "美国对新加坡有330亿美元贸易顺差，特朗普为何仍以更高关税针对新加坡？",
+      "originalTitle": "America Has A $33 Billion Trade Surplus With Singapore. So Why Is Trump Targeting It With Higher Tariffs?",
+      "region": "新加坡",
+      "topic": "贸易与物流",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSld4X010SEllNUxiSDRmbUxsNnFJTDhXQTBBeXk4U0FWNVFldnp6WDktTFNtQWxhaW5pWTlRYmU5TEp5U3hLQXpqSDRtNlRHVDB0Z2tncEFFbWZONVg3QVVBWXR0amVrQ1Jzc2V4Q2lDblJuMGlrS00xcnhES0NRLXVnXzdQaEtNVXVJU25xdlRJWDQwMzB1V2JwYmtndw?oc=5",
+      "publishedAt": "2026-11-26T08:00:00+00:00",
+      "summary": "Yahoo Finance讨论美国对新加坡存在330亿美元贸易顺差，但特朗普仍以更高关税针对新加坡的问题。",
+      "summaryZh": "Yahoo Finance讨论美国对新加坡存在330亿美元贸易顺差，但特朗普仍以更高关税针对新加坡的问题。",
+      "originalSummary": "America Has A $33 Billion Trade Surplus With Singapore. So Why Is Trump Targeting It With Higher Tariffs? Yahoo Finance",
+      "impact": "反映新加坡在美贸易政策中的潜在风险，跨境贸易与供应链企业需关注关税动向。",
+      "impactZh": "反映新加坡在美贸易政策中的潜在风险，跨境贸易与供应链企业需关注关税动向。",
+      "score": 71
+    },
+    {
+      "title": "阿联酋企业税：为何要区分自由区与指定区",
+      "titleZh": "阿联酋企业税：为何要区分自由区与指定区",
+      "originalTitle": "UAE corporate tax: Why knowing your free zone from your designated zone matters",
+      "region": "阿联酋",
+      "topic": "税务与自由区",
+      "source": "The National",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPX1ZmRFZkeHl3eEhud196R3BUT3Z4MWVjb08tSFc3aFZrbjI0U1lyNWFkd3FEN0hMWU9CSWN5NUZ6TVJPeEpXVlpWbG9sVl9abTNuRVp0MEF1Z3JJZ0d2ZUtVeDdweXptQWNKakwxYXlBalFaZEh0NXV1Z0QxODFua25QN1ZfMUt1R2k3bGRjWFZWbDROWk5RUmdhV2F3blQyRk1BbEJGSUs3dU1IRjBZdnhnXzJybVlHeUpKblBTNGM5T09NSXNGNjdPamhYbWhiSWVR?oc=5",
+      "publishedAt": "2026-11-24T04:04:46+00:00",
+      "summary": "The National解释阿联酋企业税中自由区与指定区的区别及重要性。",
+      "summaryZh": "The National解释阿联酋企业税中自由区与指定区的区别及重要性。",
+      "originalSummary": "UAE corporate tax: Why knowing your free zone from your designated zone matters The National",
+      "impact": "对在阿联酋设立实体的企业具有税务合规参考意义。",
+      "impactZh": "对在阿联酋设立实体的企业具有税务合规参考意义。",
+      "score": 71
+    },
+    {
+      "title": "阿联酋自由区：转让定价合规是保留0%企业税率的关键",
+      "titleZh": "阿联酋自由区：转让定价合规是保留0%企业税率的关键",
+      "originalTitle": "UAE Free Zones: Transfer pricing compliance key to retaining 0% corporate tax rate",
+      "region": "阿联酋",
+      "topic": "税务与自由区",
+      "source": "Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZXZkWkF0VU1GeHhqS1ViclVDM0VJMkp1WFNjYzdfcVBQWVpxVGl1X21XZkNfdGYtUWZUWW9lV2p1NU8zSVBIVDVyQ3B6MG9mNE9HZ0RzbjFhZGFMa3o2bmR4OFVubTRCQmtXRUphTllZRmJlS252T29USHhuSVphaU8zbFQ5dWxtb005UHRZRWd3T0lXYUtucVRHQ2FwT2ZPSnI0d20xcjM0aWFiQ0J6TUcybmFrNUtDeGVhY2pFTdIBzwFBVV95cUxOVlVUMy1RUXY1ODBWR2FZaXUybTBRcTk4UlJaVDMxd0tEQTRfSzZRcmNXX2UxN0dWSF9hOW9IaXJpbDdRYWs5MGtyTTlxX0V6WVZvblBmdlZXbGJnTzdzRV95MXNBU1dWWnA0VS1nc2xCZTBtbHdyTkl0bmN2eEZCWE1oYW5YSU1iSmRPWmlzTDlfNDdHY3BuNi0wWm9UQ2FaMTNJT1hoVGpHa0oySkpKaWY3dktNTXdTMHZyYm9aeThxaVI4Sk0tdWM0MzIzSmc?oc=5",
+      "publishedAt": "2026-11-26T07:13:48+00:00",
+      "summary": "Gulf News指出，阿联酋自由区企业需重视转让定价合规，以维持0%企业税率。",
+      "summaryZh": "Gulf News指出，阿联酋自由区企业需重视转让定价合规，以维持0%企业税率。",
+      "originalSummary": "UAE Free Zones: Transfer pricing compliance key to retaining 0% corporate tax rate Gulf News",
+      "impact": "提示自由区企业税务合规要求上升，可能影响利润归属与关联交易安排。",
+      "impactZh": "提示自由区企业税务合规要求上升，可能影响利润归属与关联交易安排。",
+      "score": 71
+    },
+    {
+      "title": "在香港审视整体投资组合",
+      "titleZh": "在香港审视整体投资组合",
+      "originalTitle": "Seeing the whole portfolio in Hong Kong",
+      "region": "香港",
+      "topic": "贸易与物流",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcGNZOXp3SlFOOHRZclY5ODQybU5NSmF6WjZkNVZ5ZDVJRzJzV1g5c1dBODNIblkzSTJMY0twLXQwUEhrMlN4WUtxTGZ4NWlDWWN0c1VhZTJ6YlZpRHZ3NUxnelFtaDBWOWFqaGp3dHprR1RMYVZsWm5tTUViOG5jdENlTUFmR1dhZnpHQ0hGUGNuZldHWGtxZWp6d0JFTGxJNkJWSlIwNDE2UE0?oc=5",
+      "publishedAt": "2026-12-03T05:03:36+00:00",
+      "summary": "彭博报道在香港审视整体投资组合的相关内容。",
+      "summaryZh": "彭博报道在香港审视整体投资组合的相关内容。",
+      "originalSummary": "Seeing the whole portfolio in Hong Kong Bloomberg.com",
+      "impact": "显示香港作为投资组合管理与观察窗口的角色。",
+      "impactZh": "显示香港作为投资组合管理与观察窗口的角色。",
+      "score": 68
+    },
+    {
+      "title": "新加坡财富管理公司Farro计划在香港设办公室并招聘20人",
+      "titleZh": "新加坡财富管理公司Farro计划在香港设办公室并招聘20人",
+      "originalTitle": "Singapore Wealth Firm Farro Plans Hong Kong Office With 20 Hires",
+      "region": "香港",
+      "topic": "经济政策",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTlVIV2NwakhlZ19aTmdXYURSVk8xZFZ1QW5rMUtWektrOEwtSVE2QWlyWVV5N2NrUjJYaThYVU9fc3J6dFk5ZVVHelpRZ0o3UW85WkZIa25qc2VaMkg0R0kxU1Naa0t0YmdYeHVNOEJkcGdnam9ON1ZHZG0tX2FjNGR6dy1MNmJENGZua3ZJazJPOFd2VUp6MGZLQ1JEX2tnUEh3VTRmejZsTVZKd29yQ1hMOWM2dw?oc=5",
+      "publishedAt": "2026-11-26T08:00:00+00:00",
+      "summary": "彭博报道，新加坡财富管理公司Farro计划在香港设立办公室，并招聘20人。",
+      "summaryZh": "彭博报道，新加坡财富管理公司Farro计划在香港设立办公室，并招聘20人。",
+      "originalSummary": "Singapore Wealth Firm Farro Plans Hong Kong Office With 20 Hires Bloomberg.com",
+      "impact": "显示香港对区域财富管理机构的吸引力，利好本地专业服务与人才需求。",
+      "impactZh": "显示香港对区域财富管理机构的吸引力，利好本地专业服务与人才需求。",
+      "score": 68
+    },
+    {
+      "title": "香港熊市转折令大型股票发行跌破发行价",
+      "titleZh": "香港熊市转折令大型股票发行跌破发行价",
+      "originalTitle": "Hong Kong’s Bear Turn Leaves Mega Stock Listings Under Water",
+      "region": "香港",
+      "topic": "经济政策",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTXJKLUp3WGFIOHZ2YkVfOUVIZ19ZOTl0WmtGd3A4cDNTRFVOcVBLOHFnUGZLUm9XMEZYS2xmNFhOUlhFRWstM1ZDNDQ4amwwcElMc0x0SWxFd3pRX3YxZ3NUU1Q5NmZ0WVY2SE1XbDZfbFJXak8xbndveHZRYmJWLXlwM0tlVktsWWlOQjZrbDVkYWl6UjJhZFdmaFdnU1NUQ0NKejkyeVJMU2hZdzBQRQ?oc=5",
+      "publishedAt": "2026-11-30T04:40:00+00:00",
+      "summary": "彭博报道，香港市场转熊使大型股票上市项目跌破发行价。",
+      "summaryZh": "彭博报道，香港市场转熊使大型股票上市项目跌破发行价。",
+      "originalSummary": "Hong Kong’s Bear Turn Leaves Mega Stock Listings Under Water Bloomberg.com",
+      "impact": "反映香港IPO与再融资环境承压，投资者需关注估值与发行窗口。",
+      "impactZh": "反映香港IPO与再融资环境承压，投资者需关注估值与发行窗口。",
+      "score": 68
+    },
+    {
+      "title": "香港以数据中心兆瓦资源换取人工智能资本动力",
+      "titleZh": "香港以数据中心兆瓦资源换取人工智能资本动力",
+      "originalTitle": "Hong Kong trades data center megawatts for AI capital power",
+      "region": "香港",
+      "topic": "贸易与物流",
+      "source": "Asia Times",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSWQ4U2FKMU1CSlhJSU5MNVU4YkhDZXgzRDBSZDVvUWQ2VlVMSHRqVlNOWFlhN2dvQW1kcGYwVVFzNE9kZjNvaHpsRkdmbGZfZzM3QzYzQ0tNeXFMZ25VbVBzdTVOSDVZOXBmU2ZRM2oyRHp2cURvUElIZEFCNC1UcVVTZHMxdEQ3UzY2c1dpMHFnUk96?oc=5",
+      "publishedAt": "2026-11-28T23:22:21+00:00",
+      "summary": "Asia Times报道，香港以数据中心兆瓦资源换取人工智能资本动力。",
+      "summaryZh": "Asia Times报道，香港以数据中心兆瓦资源换取人工智能资本动力。",
+      "originalSummary": "Hong Kong trades data center megawatts for AI capital power Asia Times",
+      "impact": "显示数据中心与AI投资之间的资源交换趋势，关注能源与资本落地。",
+      "impactZh": "显示数据中心与AI投资之间的资源交换趋势，关注能源与资本落地。",
+      "score": 61
+    },
+    {
+      "title": "香港如何帮助多代家族建立面向未来的结构化家族办公室",
+      "titleZh": "香港如何帮助多代家族建立面向未来的结构化家族办公室",
+      "originalTitle": "How Hong Kong helps multigenerational families create a structured family office for the future",
+      "region": "香港",
+      "topic": "经济政策",
+      "source": "South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPRzUzc250Z2lISldKUXlnT2xwdFU0WHdhRjM3RXQzSlg5Mkh5S1BCTzNvQmxNMWxRTzBDTDdUci1ua0YybVpqbjUtUWMtUWdlNHZ1bVVOYU5fTVZYYUs5TTRjYlI1WWlFaXI5c1V2LU9MMlUwMmQ4ZzgtMC10d1VTb1hpeUVjNTMzTXVnYUYyX2VfYmdkQ2VtRkpoRzItMlNFZ3Vka3VldmR6T19mdWcyc0h2YU9PbGxQUzZ1S3FjZHNyTm91VlJkU0FUWm04R1VMazhGakhla0pHclA2ZDJzMWd1bnpmbHNqajk3eEU3OFY3ZGpsNVYxbXJneXlIU2xIUXFmelIzWmhCSVRHZVE?oc=5",
+      "publishedAt": "2026-11-30T04:00:13+00:00",
+      "summary": "南华早报介绍香港如何协助多代家族建立结构化家族办公室。",
+      "summaryZh": "南华早报介绍香港如何协助多代家族建立结构化家族办公室。",
+      "originalSummary": "How Hong Kong helps multigenerational families create a structured family office for the future South China Morning Post",
+      "impact": "凸显香港在家办架构与传承服务方面的定位。",
+      "impactZh": "凸显香港在家办架构与传承服务方面的定位。",
+      "score": 61
+    },
+    {
+      "title": "财富管理人事变动：香港家族办公室协会、Kenno",
+      "titleZh": "财富管理人事变动：香港家族办公室协会、Kenno",
+      "originalTitle": "Who's Moving Where In Wealth Management? – Family Office Association Hong Kong, Kenno",
+      "region": "香港",
+      "topic": "经济政策",
+      "source": "Wealth Briefing Asia",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYURweWNYM0xuejdmeFUwTzAwWjlCd0FHWHVVNmtpbUVNS2d6cWM4RGFvUkYtS1IxR0ppVzZaY1NoME9lM191YkVmNVNabl9sbTRZa3ZoZVJTcnduTzk0UUxqU0loVkhqZ0I4YkJsVzJrOEtWSDJjUzc0Vy1OMEdGV2JMMXRNb2x4RzRFVnJtWGRkeEtiWW9relZoWWVvVlFydGlELWQ2MjI2VmFRcjBKU0JMdnRLWC0zTDY1dGFjd0tOc2JzSF9CU1BFaFFqQWZQS2ZGOVl3SkZKM091Rm5xZGRqU0dMT1RiU1ZKQjlwY2w?oc=5",
+      "publishedAt": "2026-11-22T13:42:25+00:00",
+      "summary": "Wealth Briefing Asia报道香港家族办公室协会与Kenno相关的人事变动。",
+      "summaryZh": "Wealth Briefing Asia报道香港家族办公室协会与Kenno相关的人事变动。",
+      "originalSummary": "Who's Moving Where In Wealth Management? – Family Office Association Hong Kong, Kenno Wealth Briefing Asia",
+      "impact": "反映香港家办生态中机构与人才动态。",
+      "impactZh": "反映香港家办生态中机构与人才动态。",
+      "score": 61
+    },
+    {
+      "title": "FOFO宣布以每股4美元向香港家族办公室进行600万美元私募配售",
+      "titleZh": "FOFO宣布以每股4美元向香港家族办公室进行600万美元私募配售",
+      "originalTitle": "FOFO Announces US$6.0 Million Private Placement at US$4.00 Per Share with Hong Kong Family Office",
+      "region": "香港",
+      "topic": "经济政策",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUlRkT3BlUmw2TE12b1k1dzJhRkRRbHhzWDRPS2NDYTZ6dkVLU21IZm56ejdIOUJPZ0RBNkZqU3I0TExEZmtobi1JTHNSQzdRLUs4RV9tbWg5RUR0MWExdTVFVmpjaWZxc0ItbHpNbXg5bldjVkwzN3pncUtmNU00TDd6dHh2cmpyX1NPU2tPN3FVOC1yNkVLYkstZmkzYlZQMWJPNXJycVc5SXBmMFVWNmdJbW91aE5ubllQVHVzMjZqb2NGdWJWZEpicWctSm9MU19DRVVkMDlLbDN5emlYWGlEX1FQY05DVVlBUUp3RQ?oc=5",
+      "publishedAt": "2026-12-02T19:15:00+00:00",
+      "summary": "TradingView报道，FOFO宣布以每股4美元向一家香港家族办公室进行600万美元私募配售。",
+      "summaryZh": "TradingView报道，FOFO宣布以每股4美元向一家香港家族办公室进行600万美元私募配售。",
+      "originalSummary": "FOFO Announces US$6.0 Million Private Placement at US$4.00 Per Share with Hong Kong Family Office TradingView",
+      "impact": "显示香港家办参与私募配售交易，关注相关资本流动。",
+      "impactZh": "显示香港家办参与私募配售交易，关注相关资本流动。",
+      "score": 61
+    },
+    {
+      "title": "香港家族办公室Anther Capital削减39亿美元美国股票持仓",
+      "titleZh": "香港家族办公室Anther Capital削减39亿美元美国股票持仓",
+      "originalTitle": "Hong Kong Family Office Anther Capital Cuts USD3.9 Billion in US Equity Holdings",
+      "region": "香港",
+      "topic": "资本市场",
+      "source": "Hubbis",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUlBYOFJuMlJMSXR3OGhXcURnYWRSNVdvTXQ5RDFmZHNPUmVzNHJUbVB2Ui04UlFDdnVXWGotWTVPeld6WXpGdnB2RkRIV05jS0pZWEFxbXFMTE80cGlHTVRBXzdYbDdjWjZDUTl2cTNHMGxsVUU4TTA0aVhoMVdWWnpyRExLeE56U01lSmttaDlQLTBSNTZYYzQybTVUdUxoQ0JlZ1NUdw?oc=5",
+      "publishedAt": "2026-11-23T21:04:24+00:00",
+      "summary": "Hubbis报道，香港家族办公室Anther Capital削减39亿美元美国股票持仓。",
+      "summaryZh": "Hubbis报道，香港家族办公室Anther Capital削减39亿美元美国股票持仓。",
+      "originalSummary": "Hong Kong Family Office Anther Capital Cuts USD3.9 Billion in US Equity Holdings Hubbis",
+      "impact": "反映家办资产配置调整，可能影响市场对美国股票的观察。",
+      "impactZh": "反映家办资产配置调整，可能影响市场对美国股票的观察。",
+      "score": 61
+    },
+    {
+      "title": "连接中亚与香港：跨境投资枢纽",
+      "titleZh": "连接中亚与香港：跨境投资枢纽",
+      "originalTitle": "Bridging Central Asia & Hong Kong: A Cross-Border Investment Hub",
+      "region": "香港",
+      "topic": "主权基金",
+      "source": "EJ Insight",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWjlDZ1ZiU2pmRF9NQ21lTzM0ejRtXzN2d1lGcXNhM0tkZU4zeDhHeWt0QUhyUk5rMHJWdUJVR2VRLXA3cUVYTDZaQ1hKOTN5WmdvcFNFY0RiVElQdXVQOUxobHRHanZqLXZYNEUwXzVhV0xLbkhrcXY4S3BQYndJbWlQQ2N0ZUdwRWt4Z0lORUhJVkZPZVRrRUlGMjd3V0NScHhDSGRSUzlheFJOdGlGbHBCNWhMc2pMRFVDYw?oc=5",
+      "publishedAt": "2026-11-26T08:02:00+00:00",
+      "summary": "EJ Insight讨论中亚与香港之间的跨境投资枢纽作用。",
+      "summaryZh": "EJ Insight讨论中亚与香港之间的跨境投资枢纽作用。",
+      "originalSummary": "Bridging Central Asia & Hong Kong: A Cross-Border Investment Hub EJ Insight",
+      "impact": "对关注中亚资本与香港平台连接的投资人具有参考意义。",
+      "impactZh": "对关注中亚资本与香港平台连接的投资人具有参考意义。",
+      "score": 61
+    },
+    {
+      "title": "新加坡的外商直接投资",
+      "titleZh": "新加坡的外商直接投资",
+      "originalTitle": "Foreign direct investment in Singapore",
+      "region": "新加坡",
+      "topic": "主权基金",
+      "source": "Pinsent Masons",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRWdqOF80NDQ0UUI3U2kxSmU1TXI2d01EWWF0X3VyRGVSemVseDhwdDRQVEZaZGItNGpMby00aXdjcFZtUGY1cTk0aG1wN194d2Y4OFE0VWhpd2FRb0loLWNaYi14YlkteFhHRDNySFVXeWVfelNCYmZGNHVHdkNYYW1WY0FzZUJq?oc=5",
+      "publishedAt": "2026-12-01T08:00:00+00:00",
+      "summary": "Pinsent Masons发布关于新加坡外商直接投资的内容。",
+      "summaryZh": "Pinsent Masons发布关于新加坡外商直接投资的内容。",
+      "originalSummary": "Foreign direct investment in Singapore Pinsent Masons",
+      "impact": "为评估新加坡FDI环境与跨境投资安排提供参考。",
+      "impactZh": "为评估新加坡FDI环境与跨境投资安排提供参考。",
+      "score": 61
+    }
+  ],
+  "regions": [
+    {
+      "region": "香港",
+      "storyCount": 12,
+      "focus": "家族办公室生态、资本市场、数据中心与跨境投资平台"
+    },
+    {
+      "region": "新加坡",
+      "storyCount": 2,
+      "focus": "对美贸易关税议题与外商直接投资"
+    },
+    {
+      "region": "阿联酋",
+      "storyCount": 3,
+      "focus": "金融自由区、企业税与转让定价合规"
+    },
+    {
+      "region": "海湾国家",
+      "storyCount": 1,
+      "focus": "卡塔尔投资与加纳—海湾关系"
+    }
+  ],
+  "analysis": [
+    {
+      "label": "香港家办生态",
+      "title": "香港家族办公室从财富管理延伸至交易、招聘与资产配置",
+      "body": "新闻列表显示，香港家族办公室正成为交易与招聘热点，并出现新加坡财富管理公司Farro计划在港设办公室、FOFO向香港家办进行私募配售、Anther Capital削减美国股票持仓等动态。同时，香港证监会拟议名称限制也提示家办与自营投资公司面临新的合规关注点。整体看，香港家办生态的活跃度与监管关注度同步上升。"
+    },
+    {
+      "label": "中东税制",
+      "title": "阿联酋自由区税制进入合规细化阶段",
+      "body": "阿联酋相关报道集中在金融自由区放宽限制、企业税中自由区与指定区的区分，以及转让定价合规对保留0%企业税率的重要性。对在阿联酋设立实体的跨境企业而言，自由区身份、关联交易与利润归属安排需要更精细的税务合规管理。"
+    },
+    {
+      "label": "贸易与投资",
+      "title": "新加坡同时面对贸易关税压力与FDI关注",
+      "body": "新闻列表一方面讨论美国对新加坡存在330亿美元贸易顺差、但特朗普仍以更高关税针对新加坡的问题；另一方面关注新加坡的外商直接投资。两者并置显示，新加坡在贸易政策与跨境投资环境方面仍是市场观察重点。"
+    },
+    {
+      "label": "跨区域资本",
+      "title": "海湾—香港—中亚与非洲的跨境链接受到关注",
+      "body": "政策简报讨论加纳2027年“新经济”预算作为卡塔尔投资门户并强化加纳—海湾关系；另有报道关注中亚与香港的跨境投资枢纽角色，以及香港以数据中心兆瓦资源换取人工智能资本动力。这些议题共同指向跨境资本、投资门户与资源型合作的多向连接。"
+    }
+  ],
+  "broadcastScript": {
+    "anchorName": "岚序",
+    "date": "2026-12-05",
+    "headline": "香港家族办公室活跃度上升，阿联酋自由区税制与新加坡贸易议题受关注",
+    "intro": "各位观众大家好，欢迎收看岚序财经。今天是2026年12月5日。接下来为您播报今日亚洲与海湾地区财经要点。",
+    "segments": [
+      {
+        "title": "今日概览",
+        "text": "本期情报覆盖香港家族办公室的交易与招聘、阿联酋自由区税制与转让定价合规、新加坡贸易与外商直接投资，以及卡塔尔投资与加纳—海湾关系等议题。"
+      },
+      {
+        "title": "政策简报：加纳2027年“新经济”预算有望成为卡塔尔投资门户，并强化加纳—海湾关系",
+        "text": "第1条，海湾国家政策简报：加纳2027年“新经济”预算有望成为卡塔尔投资门户，并强化加纳—海湾关系。Modern Ghana发布政策简报，讨论加纳2027年“新经济”预算如何作为卡塔尔投资入口，并加强加纳与海湾国家的关系。影响方面，对关注海湾主权资本与非洲市场连接的投资人具有参考价值，需跟踪预算细则与卡塔尔投资落地情况。"
+      },
+      {
+        "title": "香港家族办公室成为交易与招聘热点",
+        "text": "第2条，香港香港家族办公室成为交易与招聘热点。彭博报道，香港家族办公室正成为交易与招聘的活跃领域。影响方面，显示香港家办生态活跃度上升，对财富管理、专业服务和人才流动具有指示意义。"
+      },
+      {
+        "title": "视频：香港家族办公室正在如何改变",
+        "text": "第3条，香港视频：香港家族办公室正在如何改变。彭博视频关注香港家族办公室的变化。影响方面，有助于观察香港家办运营模式与市场角色的演变。"
+      },
+      {
+        "title": "阿联酋放宽金融自由区限制以提升全球吸引力",
+        "text": "第4条，阿联酋阿联酋放宽金融自由区限制以提升全球吸引力。彭博报道，阿联酋放宽金融自由区相关限制，以增强其全球吸引力。影响方面，可能影响自由区金融活动、机构设立与跨境业务安排，需关注后续监管细则。"
+      },
+      {
+        "title": "香港证监会拟议名称限制：家族办公室与自营投资公司的考量",
+        "text": "第5条，香港香港证监会拟议名称限制：家族办公室与自营投资公司的考量。Legal 500讨论香港证监会拟议的名称限制对家族办公室和自营投资公司的影响。影响方面，若实施，可能影响家办及投资公司的命名与品牌安排，相关机构需关注合规要求。"
+      }
+    ],
+    "outro": "今日重点，香港家族办公室活跃度上升，阿联酋自由区税制与新加坡贸易议题受关注。感谢收看岚序财经，我们明天见。"
+  }
+}
