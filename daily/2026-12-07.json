@@ -1,0 +1,415 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "status": "published",
+  "headline": "香港家族办公室与阿布扎比吸资成焦点，新加坡关税摩擦升温",
+  "summary": "本期情报覆盖香港、新加坡、阿联酋及海湾国家。香港方面，家族办公室成为交易、招聘与结构化财富管理热点，并出现与香港家族办公室相关的私募配售及跨境投资枢纽叙事；阿联酋方面，阿布扎比寻求吸引全球资本，同时自由区企业税与转让定价合规受到关注；新加坡方面，美国拟议关税及20%税率方案引发新方回应，但谈判窗口仍在；海湾国家方面，加纳2027年预算被政策简报视为卡塔尔投资门户。",
+  "metrics": {
+    "totalStories": 18,
+    "averageScore": 66.4,
+    "maxScore": 81,
+    "scoreGte70": 6,
+    "scoreGte60": 18,
+    "regionCounts": {
+      "香港": 6,
+      "新加坡": 7,
+      "阿联酋": 4,
+      "海湾国家": 1
+    },
+    "topicCounts": {
+      "主权基金": 4,
+      "经济政策": 8,
+      "贸易与物流": 2,
+      "税务与自由区": 2,
+      "资本市场": 1,
+      "能源与产业投资": 1
+    },
+    "articles": 18,
+    "regions": 4,
+    "hotspots": 4
+  },
+  "topStories": [
+    {
+      "title": "政策简报：加纳2027年“新经济”预算被视为卡塔尔投资门户",
+      "titleZh": "政策简报：加纳2027年“新经济”预算被视为卡塔尔投资门户",
+      "originalTitle": "Policy Brief: Ghana's 2027 \"New Economy\" budget as gateway for Qatari investment, stronger Ghana-Gulf ties",
+      "region": "海湾国家",
+      "topic": "主权基金",
+      "source": "Modern Ghana",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcGFzR09TLXNIa1BRbWtSSUxCMkNyaXZ4enhmYXFEUjNsX3VIVDhmTHFaT18tSURzVTZsTXJLS0tzU2dNZWRwUENGYXZfZURia05TaE9iajhVZktsMmtZWFRUN3B2MnlrRVVOZk96eXJRMURaeDgyWU9MV2toZ3JfYlpuZGttRTdkVmlFeVh2X0dzamfSAZMBQVVfeXFMTFBwYXNHT1Mtc0hrUFFta1JJTEIyQ3Jpdnh6eGZhcURSM2xfdUhUOGZMxppT18tSURzVTZsTXJLS0tzU2dNZWRwUENGYXZfZURia05TaE9iajhVZktsMmtZWFRUN3B2MnlrRVVOZk96eXJRMURaeDgyWU9MV2toZ3JfYlpuZGttRTdkVmlFeVh2X0dzamc?oc=5",
+      "publishedAt": "2026-11-24T08:00:00+00:00",
+      "summary": "政策简报认为，加纳2027年“新经济”预算可成为卡塔尔投资进入加纳的渠道，并推动加纳与海湾国家关系加强。",
+      "summaryZh": "政策简报认为，加纳2027年“新经济”预算可成为卡塔尔投资进入加纳的渠道，并推动加纳与海湾国家关系加强。",
+      "originalSummary": "Policy Brief: Ghana's 2027 \"New Economy\" budget as gateway for Qatari investment, stronger Ghana-Gulf ties",
+      "impact": "对海湾主权资本而言，这可能提供非洲市场的新入口；但新闻未披露具体投资工具、激励或项目，实际影响取决于预算政策落地与加纳投资环境。",
+      "impactZh": "对海湾主权资本而言，这可能提供非洲市场的新入口；但新闻未披露具体投资工具、激励或项目，实际影响取决于预算政策落地与加纳投资环境。",
+      "score": 81
+    },
+    {
+      "title": "香港家族办公室成为交易与招聘热点",
+      "titleZh": "香港家族办公室成为交易与招聘热点",
+      "originalTitle": "Hong Kong’s Family Offices Emerge as Hotbed for Deals, Hiring",
+      "region": "香港",
+      "topic": "经济政策",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeGwxbTdCNmFycHYtX21LRHN1Y0ZfU3NEYXdKb0p6NHA5Rml5dmxpV3VtZTBkYlVXWGVaTjBNWUFwcW9sdmRRSE5TQmZrV1VnbHRUcy15bUpXWUZ0cndycE1pdnVjMG01WFFsM3gwR3ZqS21LejFWMl9XaWtsUFhDWjNENWJpSWNZUVJPd3Rwa0VScnJRb08tNGZsX0JGOEtGbHhGbkZKTWJaM1pHeFhvM2ZSbXhnOG9oQ3l4Zg?oc=5",
+      "publishedAt": "2026-12-02T04:58:00+00:00",
+      "summary": "彭博报道香港家族办公室正成为交易和人才招聘的活跃领域。",
+      "summaryZh": "彭博报道香港家族办公室正成为交易和人才招聘的活跃领域。",
+      "originalSummary": "Hong Kong’s Family Offices Emerge as Hotbed for Deals, Hiring Bloomberg.com",
+      "impact": "有利于香港资产管理、专业服务与就业；具体交易规模和招聘数据未在标题中披露。",
+      "impactZh": "有利于香港资产管理、专业服务与就业；具体交易规模和招聘数据未在标题中披露。",
+      "score": 78
+    },
+    {
+      "title": "视频：香港家族办公室正在如何改变",
+      "titleZh": "视频：香港家族办公室正在如何改变",
+      "originalTitle": "Watch How Hong Kong's Family Offices Are Changing",
+      "region": "香港",
+      "topic": "经济政策",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ0VWc1I3TFM3MWt4MXhudFZhdHotTzlja25SYWFWYi1kWGR5cWtkTWdHdkNGQXl0MXFTSUtJTmN2VDd0Qko5X1RwOHVDQ0tiX2VhLWx2X2JDUGVIcHdXbkVPU1RQQjNKNWlIWTBuUWVOOVlhZWtNUzhPVXNTTlMzSUM4VXJKR1pRRm85X2RmSzZQZnRvNFM5UW93UFlTMlU?oc=5",
+      "publishedAt": "2026-12-02T02:47:37+00:00",
+      "summary": "彭博视频关注香港家族办公室正在发生的变化。",
+      "summaryZh": "彭博视频关注香港家族办公室正在发生的变化。",
+      "originalSummary": "Watch How Hong Kong's Family Offices Are Changing Bloomberg.com",
+      "impact": "视频本身未提供量化数据，但显示市场对香港家族办公室生态演变的关注；可能影响财富管理机构的品牌与人才竞争。",
+      "impactZh": "视频本身未提供量化数据，但显示市场对香港家族办公室生态演变的关注；可能影响财富管理机构的品牌与人才竞争。",
+      "score": 78
+    },
+    {
+      "title": "美国对新加坡有330亿美元贸易顺差，特朗普为何仍加征更高关税？",
+      "titleZh": "美国对新加坡有330亿美元贸易顺差，特朗普为何仍加征更高关税？",
+      "originalTitle": "America Has A $33 Billion Trade Surplus With Singapore. So Why Is Trump Targeting It With Higher Tariffs?",
+      "region": "新加坡",
+      "topic": "贸易与物流",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSld4X010SEllNUxiSDRmbUxsNnFJTDhXQTBBeXk4U0FWNVFldnp6WDktTFNtQWxhaW5pWTlRYmU5TEp5U3hLQXpqSDRtNlRHVDB0Z2tncEFFbWZONVg3QVVBWXR0amVrQ1Jzc2V4Q2lDblJuMGlrS00xcnhES0NRLXVnXzdQaEtNVXVJU25xdlRJWDQwMzB1V2JwYmtndw?oc=5",
+      "publishedAt": "2026-11-26T08:00:00+00:00",
+      "summary": "报道提出一个反差：美国对新加坡存在330亿美元贸易顺差，但特朗普仍以更高关税针对新加坡。",
+      "summaryZh": "报道提出一个反差：美国对新加坡存在330亿美元贸易顺差，但特朗普仍以更高关税针对新加坡。",
+      "originalSummary": "America Has A $33 Billion Trade Surplus With Singapore. So Why Is Trump Targeting It With Higher Tariffs? Yahoo Finance",
+      "impact": "若关税推进，可能提高双边贸易成本并增加供应链不确定性；但报道标题显示政策逻辑存在争议，后续需看实际税率与豁免安排。",
+      "impactZh": "若关税推进，可能提高双边贸易成本并增加供应链不确定性；但报道标题显示政策逻辑存在争议，后续需看实际税率与豁免安排。",
+      "score": 71
+    },
+    {
+      "title": "阿联酋企业税：区分自由区与指定区为何重要",
+      "titleZh": "阿联酋企业税：区分自由区与指定区为何重要",
+      "originalTitle": "UAE corporate tax: Why knowing your free zone from your designated zone matters",
+      "region": "阿联酋",
+      "topic": "税务与自由区",
+      "source": "The National",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPX1ZmRFZkeHl3eEhud196R3BUT3Z4MWVjb08tSFc3aFZrbjI0U1lyNWFkd3FEN0hMWU9CSWN5NUZ6TVJPeEpXVlpWbG9sVl9abTNuRVp0MEF1Z3JJZ0d2ZUtVeDdweXptQWNKakwxYXlBalFaZEh0NXV1Z0QxODFua25QN1ZfMUt1R2k3bGRjWFZWbDROWk5RUmdhV2F3blQyRk1BbEJGSUs3dU1IRjBZdnhnXzJybVlHeUpKblBTNGM5T09NSXNGNjdPamhYbWhiSWVR?oc=5",
+      "publishedAt": "2026-11-24T04:04:46+00:00",
+      "summary": "文章解释在阿联酋企业税框架下，自由区与指定区的区分为何重要。",
+      "summaryZh": "文章解释在阿联酋企业税框架下，自由区与指定区的区分为何重要。",
+      "originalSummary": "UAE corporate tax: Why knowing your free zone from your designated zone matters The National",
+      "impact": "企业需根据区域类型判断税务待遇和合规义务，选址与架构设计可能受影响。",
+      "impactZh": "企业需根据区域类型判断税务待遇和合规义务，选址与架构设计可能受影响。",
+      "score": 71
+    },
+    {
+      "title": "阿联酋自由区：转让定价合规是维持0%企业税率的关键",
+      "titleZh": "阿联酋自由区：转让定价合规是维持0%企业税率的关键",
+      "originalTitle": "UAE Free Zones: Transfer pricing compliance key to retaining 0% corporate tax rate",
+      "region": "阿联酋",
+      "topic": "税务与自由区",
+      "source": "Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZXZkWkF0VU1GeHhqS1ViclVDM0VJMkp1WFNjYzdfcVBQWVpxVGl1X21XZkNfdGYtUWZUWW9lV2p1NU8zSVBIVDVyQ3B6MG9mNE9HZ0RzbjFhZGFMa3o2bmR4OFVubTRCQmtXRUphTllZRmJlS252T29USHhuSVphaU8zbFQ5dWxtb005UHRZRWd3T0lXYUtucVRHQ2FwT2ZPSnI0d20xcjM0aWFiQ0J6TUcybmFrNUtDeGVhY2pFTdIBzwFBVV95cUxOVlVUMy1RUXY1ODBWR2FZaXUybTBRcTk4UlJaVDMxd0tEQTRfSzZRcmNXX2UxN0dWSF9hOW9IaXJpbDdRYWs5MGtyTTlxX0V6WVZvblBmdlZXbGJnTzdzRV95MXNBU1dWWnA0VS1nc2xCZTBtbHdyTkl0bmN2eEZCWE1oYW5YSU1iSmRPWmlzTDlfNDdHY3BuNi0wWm9UQ2FaMTNJT1hoVGpHa0oySkpKaWY3dktNTXdTMHZyYm9aeThxaVI4Sk0tdWM0MzIzSmc?oc=5",
+      "publishedAt": "2026-11-26T07:13:48+00:00",
+      "summary": "报道指出，在阿联酋自由区，转让定价合规是保留0%企业税率的关键。",
+      "summaryZh": "报道指出，在阿联酋自由区，转让定价合规是保留0%企业税率的关键。",
+      "originalSummary": "UAE Free Zones: Transfer pricing compliance key to retaining 0% corporate tax rate Gulf News",
+      "impact": "自由区企业若转让定价文档或合规不足，可能面临优惠资格和税务成本变化；具体规则以原文为准。",
+      "impactZh": "自由区企业若转让定价文档或合规不足，可能面临优惠资格和税务成本变化；具体规则以原文为准。",
+      "score": 71
+    },
+    {
+      "title": "阿布扎比希望成为全球资本磁石",
+      "titleZh": "阿布扎比希望成为全球资本磁石",
+      "originalTitle": "Abu Dhabi Wants to Become a Magnet for the World’s Capital",
+      "region": "阿联酋",
+      "topic": "资本市场",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMUk5RTRSOWI0SWJKbDE3QWlqbkExUnhMaHlSZ0ZpdE11b2FZWk5BS2t5YWxURE9idE1jMzgyMzJWVkl1QmJVdEFfY0FqemdOSE84dUh0X20yM1dxSUJmY2JSYTJyaE1lOFpyTG5iLWZ3eFNTbmx1cmdUYkZLX24wTUQ3M3V2SVpUU2hwU2hvenFJRkk5U1ZxN3lDM2FTdGp3d0J4elpvM01fOVZ0MVE?oc=5",
+      "publishedAt": "2026-12-07T08:33:53+00:00",
+      "summary": "彭博报道阿布扎比希望成为吸引全球资本的目的地。",
+      "summaryZh": "彭博报道阿布扎比希望成为吸引全球资本的目的地。",
+      "originalSummary": "Abu Dhabi Wants to Become a Magnet for the World’s Capital Bloomberg.com",
+      "impact": "这可能增强阿联酋在基金、资产管理和金融服务方面的机会；新闻标题未披露具体政策工具。",
+      "impactZh": "这可能增强阿联酋在基金、资产管理和金融服务方面的机会；新闻标题未披露具体政策工具。",
+      "score": 68
+    },
+    {
+      "title": "阿布扎比的下一个大赌注：管理他人的资金",
+      "titleZh": "阿布扎比的下一个大赌注：管理他人的资金",
+      "originalTitle": "Abu Dhabi’s Next Big Bet Is on Other People’s Money",
+      "region": "阿联酋",
+      "topic": "经济政策",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZEFZZWN3MGlqZ1F4cVZydEc4VGtIMDlhYlRIWFFyOGJqbHctQWRiejlVb0FYazUyVEV3empraVM5N0JQM3V1NVIwMGV5OWl5Y2dteF9Ldk10MTVoM190MnJUMDM0RjQtNEhBQmFpbjk2T21TVmZiMXMxUXVjSnVLeTktRmxpRGFxN0EzQWNGZGRIa29Vb084bEFMUmFaa2RReENsUlkxa1hYM2JQY2hGSVBXSXljWC00aG96MW1BVzBmNWRnakRkRC0zOA?oc=5",
+      "publishedAt": "2026-12-07T07:59:41+00:00",
+      "summary": "彭博称阿布扎比的下一个重要押注是管理“他人的资金”。",
+      "summaryZh": "彭博称阿布扎比的下一个重要押注是管理“他人的资金”。",
+      "originalSummary": "Abu Dhabi’s Next Big Bet Is on Other People’s Money Bloomberg.com",
+      "impact": "这指向阿布扎比拓展外部资本管理业务，可能带来资产管理、托管和专业服务需求。",
+      "impactZh": "这指向阿布扎比拓展外部资本管理业务，可能带来资产管理、托管和专业服务需求。",
+      "score": 68
+    },
+    {
+      "title": "香港以数据中心兆瓦换取AI资本与算力",
+      "titleZh": "香港以数据中心兆瓦换取AI资本与算力",
+      "originalTitle": "Hong Kong trades data center megawatts for AI capital power",
+      "region": "香港",
+      "topic": "贸易与物流",
+      "source": "Asia Times",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSWQ4U2FKMU1CSlhJSU5MNVU4YkhDZXgzRDBSZDVvUWQ2VlVMSHRqVlNOWFlhN2dvQW1kcGYwVVFzNE9kZjNvaHpsRkdmbGZfZzM3QzYzQ0tNeXFMZ25VbVBzdTVOSDVZOXBmU2ZRM2oyRHp2cURvUElIZEFCNC1UcVVTZHMxdEQ3UzY2c1dpMHFnUk96?oc=5",
+      "publishedAt": "2026-11-29T08:00:00+00:00",
+      "summary": "亚洲时报报道香港以数据中心兆瓦容量换取AI资本和算力发展。",
+      "summaryZh": "亚洲时报报道香港以数据中心兆瓦容量换取AI资本和算力发展。",
+      "originalSummary": "Hong Kong trades data center megawatts for AI capital power Asia Times",
+      "impact": "可能促进数据中心、能源与AI投资联动；电力供应、资本落地和监管安排仍是关键变量。",
+      "impactZh": "可能促进数据中心、能源与AI投资联动；电力供应、资本落地和监管安排仍是关键变量。",
+      "score": 61
+    },
+    {
+      "title": "FOFO宣布与香港家族办公室完成600万美元私募配售",
+      "titleZh": "FOFO宣布与香港家族办公室完成600万美元私募配售",
+      "originalTitle": "FOFO Announces US$6.0 Million Private Placement at US$4.00 Per Share with Hong Kong Family Office",
+      "region": "香港",
+      "topic": "经济政策",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ2Frcm9oZmdOci03MmpSYTBvQ1RXMUFwRXZ6bkttZV9JTDc5NWJsVmE1Z0UxMHUtcWIwaGh5V1F3a0txaDQ3MUxCQXMyQWhTYU1DM1JlTGlYT25XeURQbHNWcWxCcS12amVjaGVGVEdfelJmRXVxTWwzbktER3JoSTVwRW1tamU4anRxZ1A1QQ?oc=5",
+      "publishedAt": "2026-12-02T19:15:00+00:00",
+      "summary": "FOFO宣布以每股4美元、总规模600万美元向香港家族办公室进行私募配售。",
+      "summaryZh": "FOFO宣布以每股4美元、总规模600万美元向香港家族办公室进行私募配售。",
+      "originalSummary": "FOFO Announces US$6.0 Million Private Placement at US$4.00 Per Share with Hong Kong Family Office Yahoo Finance",
+      "impact": "显示香港家族办公室参与跨境私募交易；投资用途和条款细节未在标题中披露。",
+      "impactZh": "显示香港家族办公室参与跨境私募交易；投资用途和条款细节未在标题中披露。",
+      "score": 61
+    },
+    {
+      "title": "香港如何帮助多代家族建立面向未来的结构化家族办公室",
+      "titleZh": "香港如何帮助多代家族建立面向未来的结构化家族办公室",
+      "originalTitle": "How Hong Kong helps multigenerational families create a structured family office for the future",
+      "region": "香港",
+      "topic": "经济政策",
+      "source": "South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPRzUzc250Z2lISldKUXlnT2xwdFU0WHdhRjM3RXQzSlg5Mkh5S1BCTzNvQmxNMWxRTzBDTDdUci1ua0YybVpqbjUtUWMtUWdlNHZ1bVVOYU5fTVZYYUs5TTRjYlI1WWlFaXI5c1V2LU9MMlUwMmQ4ZzgtMC10d1VTb1hpeUVjNTMzTXVnYUYyX2VfYmdkQ2VtRkpoRzItMlNFZ3Vka3VldmR6T19mdWcyc0h2YU9PbGxQUzZ1S3FjZHNyTm91VlJkU0FUWm04R1VMazhGakhla0pHclA2ZDJzMWd1bnpmbHNqajk3eEU3OFY3ZGpsNVYxbXJneXlIU2xIUXFmelIzWmhCSVRHZVE?oc=5",
+      "publishedAt": "2026-11-30T04:00:13+00:00",
+      "summary": "南华早报文章介绍香港如何协助多代家族建立面向未来的结构化家族办公室。",
+      "summaryZh": "南华早报文章介绍香港如何协助多代家族建立面向未来的结构化家族办公室。",
+      "originalSummary": "How Hong Kong helps multigenerational families create a structured family office for the future South China Morning Post",
+      "impact": "有利于香港财富传承、家族治理和专业服务需求；具体案例与政策工具需参考原文。",
+      "impactZh": "有利于香港财富传承、家族治理和专业服务需求；具体案例与政策工具需参考原文。",
+      "score": 61
+    },
+    {
+      "title": "连接中亚与香港：跨境投资枢纽",
+      "titleZh": "连接中亚与香港：跨境投资枢纽",
+      "originalTitle": "Bridging Central Asia & Hong Kong: A Cross-Border Investment Hub",
+      "region": "香港",
+      "topic": "主权基金",
+      "source": "EJ Insight",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWjlDZ1ZiU2pmRF9NQ21lTzM0ejRtXzN2d1lGcXNhM0tkZU4zeDhHeWt0QUhyUk5rMHJWdUJVR2VRLXA3cUVYTDZaQ1hKOTN5WmdvcFNFY0RiVElQdXVQOUxobHRHanZqLXZYNEUwXzVhV0xLbkhrcXY4S3BQYndJbWlQQ2N0ZUdwRWt4Z0lORUhJVkZPZVRrRUlGMjd3V0NScHhDSGRSUzlheFJOdGlGbHBCNWhMc2pMRFVDYw?oc=5",
+      "publishedAt": "2026-11-26T08:02:00+00:00",
+      "summary": "EJ Insight报道香港作为连接中亚的跨境投资枢纽。",
+      "summaryZh": "EJ Insight报道香港作为连接中亚的跨境投资枢纽。",
+      "originalSummary": "Bridging Central Asia & Hong Kong: A Cross-Border Investment Hub EJ Insight",
+      "impact": "可能促进香港与中亚之间的资本流动和项目融资；新闻未披露具体交易规模。",
+      "impactZh": "可能促进香港与中亚之间的资本流动和项目融资；新闻未披露具体交易规模。",
+      "score": 61
+    },
+    {
+      "title": "新加坡的外国直接投资",
+      "titleZh": "新加坡的外国直接投资",
+      "originalTitle": "Foreign direct investment in Singapore",
+      "region": "新加坡",
+      "topic": "主权基金",
+      "source": "Pinsent Masons",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRWdqOF80NDQ0UUI3U2kxSmU1TXI2d01EWWF0X3VyRGVSemVseDhwdDRQVEZaZGItNGpMby00aXdjcFZtUGY1cTk0aG1wN194d2Y4OFE0VWhpd2FRb0loLWNaYi14YlkteFhHRDNySFVXeWVfelNCYmZGNHVHdkNYYW1WY0FzZUJq?oc=5",
+      "publishedAt": "2026-12-01T08:00:00+00:00",
+      "summary": "Pinsent Masons发布关于新加坡外国直接投资的内容。",
+      "summaryZh": "Pinsent Masons发布关于新加坡外国直接投资的内容。",
+      "originalSummary": "Foreign direct investment in Singapore Pinsent Masons",
+      "impact": "为投资者提供新加坡FDI监管与市场进入的参考；具体政策细节需查阅原文。",
+      "impactZh": "为投资者提供新加坡FDI监管与市场进入的参考；具体政策细节需查阅原文。",
+      "score": 61
+    },
+    {
+      "title": "新加坡收紧投资连结型保险披露规则",
+      "titleZh": "新加坡收紧投资连结型保险披露规则",
+      "originalTitle": "Singapore tightens disclosure rules for investment-linked insurance",
+      "region": "新加坡",
+      "topic": "主权基金",
+      "source": "Insurance Asia",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZGJ5ck9sYlhwZDBzcGlKQVVxMG9qSTFMTWY2REk0bmFLTmdiWGNBaE1xVVV4OFZfYjA5UnRlNlZobHZNWFpqNWZBeEFEZ1NqR0RuYkdoNFo2SGVEdnJ3OFRHeVVhbUZhWVAzSnBhaWdXNnlPcE9UWmROTXVKc0NrZXpKa1hfY1prZnkxdVY1WFFTX2RBMzJUaWwyUnBSd2FWUHFHX0dqTQ?oc=5",
+      "publishedAt": "2026-11-30T07:32:19+00:00",
+      "summary": "Insurance Asia报道新加坡收紧投资连结型保险的披露规则。",
+      "summaryZh": "Insurance Asia报道新加坡收紧投资连结型保险的披露规则。",
+      "originalSummary": "Singapore tightens disclosure rules for investment-linked insurance Insurance Asia",
+      "impact": "提高产品透明度，可能增加保险机构合规成本并影响销售流程。",
+      "impactZh": "提高产品透明度，可能增加保险机构合规成本并影响销售流程。",
+      "score": 61
+    },
+    {
+      "title": "从约束到合作：新加坡与东南亚能源转型",
+      "titleZh": "从约束到合作：新加坡与东南亚能源转型",
+      "originalTitle": "From Constraints to Cooperation: Singapore and Southeast Asia’s Energy Transition",
+      "region": "新加坡",
+      "topic": "能源与产业投资",
+      "source": "Singapore Economic Development Board (EDB)",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbFI3NV95WUdoR0lsSnhxQ09iY0JWY3hIMzBTeVZJSFRiQ1VjSlNnQUstYjNyMG5WX29VWnR4RVlWcnJVQWxfZXhvVW1oaXp5VUQxWHdLR2oyQm9Kaloxb0dqekxvS0pXcjNwY1lsNUlJTEZsNUNuVUU5RHhaS2FISjRLQm5yczd1MVQzdm9YRHRvNUZsZU1GTmJvMjBmS2QzS1pjaDF1UGFoTXFPS2xwRU92RFBJSkhSRnYwcg?oc=5",
+      "publishedAt": "2026-12-03T08:00:00+00:00",
+      "summary": "新加坡经发局文章讨论新加坡与东南亚能源转型从约束走向合作。",
+      "summaryZh": "新加坡经发局文章讨论新加坡与东南亚能源转型从约束走向合作。",
+      "originalSummary": "From Constraints to Cooperation: Singapore and Southeast Asia’s Energy Transition Singapore Economic Development Board (EDB)",
+      "impact": "可能影响区域能源投资、跨境电力和绿色金融合作；具体项目未在标题中披露。",
+      "impactZh": "可能影响区域能源投资、跨境电力和绿色金融合作；具体项目未在标题中披露。",
+      "score": 61
+    },
+    {
+      "title": "新加坡反驳美国对养老金计划的关税逻辑，东南亚作出回应",
+      "titleZh": "新加坡反驳美国对养老金计划的关税逻辑，东南亚作出回应",
+      "originalTitle": "Singapore rebuts US tariffs logic on pensions scheme, as Southeast Asia hits back",
+      "region": "新加坡",
+      "topic": "经济政策",
+      "source": "South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQUsxX0lWdkRCLV9hUmtOREgxQmw4b1VwNTdvN29UUXoybm11RG1HSVY0QVZIVVlkdjhaUVhKaTNvYUZtc3Jnc2ZsNkVjWmRaVHFEbFVRekdpQnFPSUFpaHZ0R2hydVlPVkNTejlSV0JnWlNpRDdHV0g1M05hdEt1S01kYlhVc2x0Z2dlbTlUSHBiN0xXbnNGRlh5UzZUYndEa1djaUtGb3JfZXpLMTZSei1CNkpYbkgwektBWVo5TdIBvwFBVV95cUxNeFlCc0dycG5ySzhsT1FiQ3IxcVRfQ1lQejBQWVY5eU5INENhSmk5dkxrYXBuakpBckpDdVhnb0J4OWR1WXJYYVZJenRva0VBd3ZCb0IwcWRpX1EzZmJYYWZ2UFdTRkNRUkl1b0xSQzM2RFlSdTZ5bWNLT3gxUEJOMGZ6VHpmVHctcWdpZllIRjNlNmFQXzRPQkdxRVlyNk9vRnJIZWUxMXVQM3FYYllnZTFMTTY5WUp6SURGZ2tNdw?oc=5",
+      "publishedAt": "2026-11-26T08:00:00+00:00",
+      "summary": "南华早报报道新加坡反驳美国将养老金计划与关税挂钩的逻辑，东南亚国家作出回应。",
+      "summaryZh": "南华早报报道新加坡反驳美国将养老金计划与关税挂钩的逻辑，东南亚国家作出回应。",
+      "originalSummary": "Singapore rebuts US tariffs logic on pensions scheme, as Southeast Asia hits back South China Morning Post",
+      "impact": "贸易摩擦可能波及东南亚政策协调和对美投资环境；后续需关注谈判与关税范围。",
+      "impactZh": "贸易摩擦可能波及东南亚政策协调和对美投资环境；后续需关注谈判与关税范围。",
+      "score": 61
+    },
+    {
+      "title": "新加坡对美国拟议关税表示“非常失望”",
+      "titleZh": "新加坡对美国拟议关税表示“非常失望”",
+      "originalTitle": "Singapore 'very disappointed' with proposed US tariffs",
+      "region": "新加坡",
+      "topic": "经济政策",
+      "source": "VnExpress International",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVm1TTGh2Tk52VkREdFBMdElXM0VqWG9jZ0RCaFZvU3B0X29DdXlUaDBPOGRrTGpjM2VCdGI3NC13eVZsaERBT1FIUEt4cHRDbENMWmxyVzFVd0ZkcGFydkNiUndkdFpGYXk2VnkzOWNkY3laUXNWc2JJbkpEclRkUGI0ZXJzWGZ0dDNQelkxWU1RTDBoSWN6Y0NJZVpkTXdQNDRXSXF1MjI3cUdtUTExLQ?oc=5",
+      "publishedAt": "2026-11-26T08:00:00+00:00",
+      "summary": "新加坡对美国拟议关税表示“非常失望”。",
+      "summaryZh": "新加坡对美国拟议关税表示“非常失望”。",
+      "originalSummary": "Singapore 'very disappointed' with proposed US tariffs VnExpress International",
+      "impact": "反映双边贸易摩擦升温，可能影响企业信心和谈判走向。",
+      "impactZh": "反映双边贸易摩擦升温，可能影响企业信心和谈判走向。",
+      "score": 61
+    },
+    {
+      "title": "美国提议20%关税但仍为降低对新加坡关税留有余地",
+      "titleZh": "美国提议20%关税但仍为降低对新加坡关税留有余地",
+      "originalTitle": "US leaves door open to lower Singapore tariff deal even as it proposes 20% levy",
+      "region": "新加坡",
+      "topic": "经济政策",
+      "source": "The Straits Times",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaDIwWnR2emV4cFRJUl8tQXc1QzFMb1JoT0h3S2RSMzMxekE5MkhmMkRZVmZNU2JOeHZ3eG4zLUVIajZVV3c0VEtYZjNpQUtZR01VUkRSd0xYQVdRdTkxTVEzNlBsWEJCbndHR19ITDhJbmlFR0RXRjV0UWQ3M2w2eDF1dk9rWmJySHE5ODFxdUxuZmJtSllKeDgwQjM2MGhha2RwN3B1b1RoeHg3dkgwV3N1Uk9XdWxHc3B4LQ?oc=5",
+      "publishedAt": "2026-11-26T08:00:00+00:00",
+      "summary": "海峡时报报道美国提议对新加坡征收20%关税，同时保留达成更低关税协议的空间。",
+      "summaryZh": "海峡时报报道美国提议对新加坡征收20%关税，同时保留达成更低关税协议的空间。",
+      "originalSummary": "US leaves door open to lower Singapore tariff deal even as it proposes 20% levy The Straits Times",
+      "impact": "关税结果仍不确定，企业需关注谈判进展并评估供应链调整。",
+      "impactZh": "关税结果仍不确定，企业需关注谈判进展并评估供应链调整。",
+      "score": 61
+    }
+  ],
+  "regions": [
+    {
+      "region": "香港",
+      "storyCount": 6,
+      "keyThemes": [
+        "家族办公室",
+        "AI数据中心",
+        "跨境投资"
+      ]
+    },
+    {
+      "region": "新加坡",
+      "storyCount": 7,
+      "keyThemes": [
+        "美国关税",
+        "外国直接投资",
+        "保险披露",
+        "能源转型"
+      ]
+    },
+    {
+      "region": "阿联酋",
+      "storyCount": 4,
+      "keyThemes": [
+        "全球资本吸筹",
+        "自由区税务",
+        "转让定价"
+      ]
+    },
+    {
+      "region": "海湾国家",
+      "storyCount": 1,
+      "keyThemes": [
+        "卡塔尔投资",
+        "加纳预算",
+        "海湾-非洲关系"
+      ]
+    }
+  ],
+  "analysis": [
+    {
+      "label": "香港",
+      "title": "家族办公室从财富管理走向交易与人才中心",
+      "body": "新闻列表显示，彭博连续关注香港家族办公室成为交易和招聘热点及其变化；南华早报讨论多代家族的结构化家族办公室；FOFO披露与香港家族办公室的600万美元私募配售；另有报道将香港定位为连接中亚的跨境投资枢纽，并以数据中心兆瓦换取AI资本。综合看，香港家族办公室生态正从单一财富管理扩展到交易、人才、跨境配置和产业资本。对跨境投资者而言，香港的专业服务与资本通道价值上升，但具体交易规模和监管效果仍需跟踪。"
+    },
+    {
+      "label": "阿联酋",
+      "title": "阿布扎比吸资与自由区税务合规并行",
+      "body": "彭博两条报道分别称阿布扎比希望成为全球资本磁石，并把“管理他人的资金”作为下一大押注。与此同时，The National和Gulf News提醒，阿联酋企业税下自由区与指定区的区分、以及自由区转让定价合规，是保留0%企业税率的关键。对拟设立区域总部或基金架构的投资者，阿布扎比的吸资叙事需要与税务实质、合规文档和区域选择同步评估。"
+    },
+    {
+      "label": "新加坡",
+      "title": "美国关税压力上升，但谈判窗口仍未关闭",
+      "body": "新闻列表显示，美国对新加坡存在330亿美元贸易顺差的背景下，特朗普仍提议更高关税，具体包括20% levy；新加坡表示“非常失望”，并反驳美国将养老金计划与关税挂钩的逻辑，东南亚作出回应。同时，报道称美国仍为更低关税协议留有余地。对企业而言，短期应关注关税范围和生效时间，中期需评估供应链与投资布局的弹性。"
+    },
+    {
+      "label": "海湾-非洲",
+      "title": "加纳预算被包装为卡塔尔投资门户",
+      "body": "Modern Ghana的政策简报称，加纳2027年“新经济”预算可成为卡塔尔投资进入加纳的渠道，并加强加纳与海湾国家关系。该报道属于政策倡导视角，新闻列表未披露具体项目、金额或激励安排。对海湾资本而言，这提供了非洲市场的新叙事，但实际投资仍需评估预算执行、监管环境和项目回报。"
+    }
+  ],
+  "broadcastScript": {
+    "anchorName": "岚序",
+    "date": "2026-12-07",
+    "headline": "香港家族办公室与阿布扎比吸资成焦点，新加坡关税摩擦升温",
+    "intro": "各位观众大家好，欢迎收看岚序财经。今天是2026年12月7日。接下来为您播报今日亚洲与海湾地区财经要点。",
+    "segments": [
+      {
+        "title": "今日概览",
+        "text": "本期情报覆盖香港、新加坡、阿联酋及海湾国家。香港方面，家族办公室成为交易、招聘与结构化财富管理热点，并出现与香港家族办公室相关的私募配售及跨境投资枢纽叙事；阿联酋方面，阿布扎比寻求吸引全球资本，同时自由区企业税与转让定价合规受到关注；新加坡方面，美国拟议关税及20%税率方案引发新方回应，但谈判窗口仍在；海湾国家方面，加纳2027年预算被政策简报视为卡塔尔投资门户。"
+      },
+      {
+        "title": "政策简报：加纳2027年“新经济”预算被视为卡塔尔投资门户",
+        "text": "第1条，海湾国家政策简报：加纳2027年“新经济”预算被视为卡塔尔投资门户。政策简报认为，加纳2027年“新经济”预算可成为卡塔尔投资进入加纳的渠道，并推动加纳与海湾国家关系加强。影响方面，对海湾主权资本而言，这可能提供非洲市场的新入口；但新闻未披露具体投资工具、激励或项目，实际影响取决于预算政策落地与加纳投资环境。"
+      },
+      {
+        "title": "香港家族办公室成为交易与招聘热点",
+        "text": "第2条，香港香港家族办公室成为交易与招聘热点。彭博报道香港家族办公室正成为交易和人才招聘的活跃领域。影响方面，有利于香港资产管理、专业服务与就业；具体交易规模和招聘数据未在标题中披露。"
+      },
+      {
+        "title": "视频：香港家族办公室正在如何改变",
+        "text": "第3条，香港视频：香港家族办公室正在如何改变。彭博视频关注香港家族办公室正在发生的变化。影响方面，视频本身未提供量化数据，但显示市场对香港家族办公室生态演变的关注；可能影响财富管理机构的品牌与人才竞争。"
+      },
+      {
+        "title": "美国对新加坡有330亿美元贸易顺差，特朗普为何仍加征更高关税？",
+        "text": "第4条，新加坡美国对新加坡有330亿美元贸易顺差，特朗普为何仍加征更高关税？。报道提出一个反差：美国对新加坡存在330亿美元贸易顺差，但特朗普仍以更高关税针对新加坡。影响方面，若关税推进，可能提高双边贸易成本并增加供应链不确定性；但报道标题显示政策逻辑存在争议，后续需看实际税率与豁免安排。"
+      },
+      {
+        "title": "阿联酋企业税：区分自由区与指定区为何重要",
+        "text": "第5条，阿联酋阿联酋企业税：区分自由区与指定区为何重要。文章解释在阿联酋企业税框架下，自由区与指定区的区分为何重要。影响方面，企业需根据区域类型判断税务待遇和合规义务，选址与架构设计可能受影响。"
+      }
+    ],
+    "outro": "今日重点，香港家族办公室与阿布扎比吸资成焦点，新加坡关税摩擦升温。感谢收看岚序财经，我们明天见。"
+  }
+}
