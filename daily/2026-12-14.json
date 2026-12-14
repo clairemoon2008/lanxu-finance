@@ -1,0 +1,416 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "status": "published",
+  "headline": "香港家族办公室与基金税制改革提速，新加坡推进贸易与绿色能源合作，阿联酋完善税务与机构投资政策",
+  "summary": "本期新闻聚焦香港家族办公室生态与附带权益、基金及数字资产税收优惠；新加坡方面涉及RCEP、跨境绿色电力、绿色经济合作与家族办公室政策；阿联酋方面涉及迪拜宗教基金投资政策和税务程序法修订。整体显示区域财富管理、税务竞争、绿色能源合作与主权/机构资金配置是跨境投资关注重点。",
+  "metrics": {
+    "totalStories": 18,
+    "highImpactCount": 6,
+    "averageScore": 65.5,
+    "regionCounts": {
+      "香港": 9,
+      "新加坡": 7,
+      "阿联酋": 2,
+      "海湾国家": 2
+    },
+    "topicCounts": {
+      "税务与自由区": 5,
+      "经济政策": 4,
+      "贸易与物流": 4,
+      "主权基金": 3,
+      "能源与产业投资": 2
+    },
+    "coverageNote": "地区统计按新闻列表标注地区汇总；海湾国家条目与阿联酋条目存在包含关系，不作简单相加。",
+    "articles": 18,
+    "regions": 4,
+    "hotspots": 4
+  },
+  "topStories": [
+    {
+      "title": "香港家族办公室正在如何转变",
+      "titleZh": "香港家族办公室正在如何转变",
+      "originalTitle": "Watch How Hong Kong's Family Offices Are Changing",
+      "region": "香港",
+      "topic": "经济政策",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ0VWc1I3TFM3MWt4MXhudFZhdHotTzlja25SYWFWYi1kWGR5cWtkTWdHdkNGQXl0MXFTSUtJTmN2VDd0Qko5X1RwOHVDQ0tiX2VhLWx2X2JDUGVIcHdXbkVPU1RQQjNKNWlIWTBuUWVOOVlhZWtNUzhPVXNTTlMzSUM4VXJKR1pRRm85X2RmSzZQZnRvNFM5UW93UFlTMlU?oc=5",
+      "publishedAt": "2026-12-02T08:00:00+00:00",
+      "summary": "彭博报道关注香港家族办公室生态的变化，新闻列表未提供更细数据或具体案例。",
+      "summaryZh": "彭博报道关注香港家族办公室生态的变化，新闻列表未提供更细数据或具体案例。",
+      "originalSummary": "Watch How Hong Kong's Family Offices Are Changing Bloomberg.com",
+      "impact": "该报道提示香港家族办公室生态正在演变，可能影响跨境财富管理、交易与人才配置，但新闻列表未给出具体数据。",
+      "impactZh": "该报道提示香港家族办公室生态正在演变，可能影响跨境财富管理、交易与人才配置，但新闻列表未给出具体数据。",
+      "score": 78
+    },
+    {
+      "title": "香港通过对冲基金与家族办公室附带权益税收优惠",
+      "titleZh": "香港通过对冲基金与家族办公室附带权益税收优惠",
+      "originalTitle": "Hong Kong passes carried interest tax break for hedge funds, family offices",
+      "region": "香港",
+      "topic": "税务与自由区",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVi1OR2ZRVmZpLXR6Um12ckMzS0Q1UVJYUE1hUWZfVkJMWXlJWGloNGR3QkF6STVieGNJV3R4b0RsZjdKNFpPMUZYOHFlc1VLY3pZbHo5Z0RfZHlrSU8ybl9HaHplR3M0Qmw2dVBsSk5INFdQRnQ2NC1ubThQNkhvX1VIWVFjd0VTaHJkdER5dTVZZkhnNVYzeS1kWmJxMmdPRE0wQktnRmR3ajNOMTM2TDNn?oc=5",
+      "publishedAt": "2026-12-09T09:31:47+00:00",
+      "summary": "路透报道香港通过附带权益税收优惠，覆盖对冲基金和家族办公室，旨在提升香港资产管理吸引力。",
+      "summaryZh": "路透报道香港通过附带权益税收优惠，覆盖对冲基金和家族办公室，旨在提升香港资产管理吸引力。",
+      "originalSummary": "Hong Kong passes carried interest tax break for hedge funds, family offices Reuters",
+      "impact": "附带权益税优可降低基金管理人员及家族办公室在香港运营的税务负担，增强香港与新加坡等财富管理中心竞争的吸引力。",
+      "impactZh": "附带权益税优可降低基金管理人员及家族办公室在香港运营的税务负担，增强香港与新加坡等财富管理中心竞争的吸引力。",
+      "score": 71
+    },
+    {
+      "title": "香港通过法案完善基金、家族办公室及附带权益税制",
+      "titleZh": "香港通过法案完善基金、家族办公室及附带权益税制",
+      "originalTitle": "Hong Kong passes bill to enhance tax regimes for funds, family offices and carried interest",
+      "region": "香港",
+      "topic": "税务与自由区",
+      "source": "EY",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQW5LNUV3cXFYY3dpR0h6M2VxM0h1a1FoMUR5WnkxVVBTbDFLSVNuMERXTWh0ejJPbFNsQmNmd3hOU0xLMkQ4bE5tbHQ3QTBFUzZ6Vi00Qm8yR0NJa25oUWtQcW96ZElnNFR2NGZqRDRHVzUtVVZaWjhJV05aZjFRTF81dEFGQ2RFZWNrWkFVOXc2bTRSWV9XRHZXeWppWTR0dlJrTEV3SVZQUzZxeXJHaDRFcE5GWndmT19tZ2FjWjUzNmtteWowOXdCVXMzdXJMcmRnSHFXRjlZT2lEZjUw?oc=5",
+      "publishedAt": "2026-12-09T08:00:00+00:00",
+      "summary": "安永指出香港通过相关法案，优化基金、家族办公室及附带权益的税收制度安排。",
+      "summaryZh": "安永指出香港通过相关法案，优化基金、家族办公室及附带权益的税收制度安排。",
+      "originalSummary": "Hong Kong passes bill to enhance tax regimes for funds, family offices and carried interest EY",
+      "impact": "该法案反映香港持续优化基金与家族办公室税制，可能提高跨境基金架构设立的税务确定性，并强化香港资产管理中心功能。",
+      "impactZh": "该法案反映香港持续优化基金与家族办公室税制，可能提高跨境基金架构设立的税务确定性，并强化香港资产管理中心功能。",
+      "score": 71
+    },
+    {
+      "title": "香港立法会批准更广泛的基金与家族办公室税收优惠，涵盖数字资产",
+      "titleZh": "香港立法会批准更广泛的基金与家族办公室税收优惠，涵盖数字资产",
+      "originalTitle": "Hong Kong Legislative Council Approves Broader Tax Concessions for Funds and Family Offices, Including Digital Assets",
+      "region": "香港",
+      "topic": "税务与自由区",
+      "source": "Crowdfund Insider",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQM2RzTW84bjBCMWd0MHJab2lqcHZOMG1CM1pQVFNNM0pRdVpMY3hncWlla2ZuaU9NZVBmTUU5azBJQ1I5MmtYaUlJNTZPR1VIX3hremxiZHJqV29ST0IzakhsaGVxV05wVFg3ZUtlSEVXVl81WlZPbkRSYzJSV3pVUVNmTWN3SXRPa0Jac2REYVFQNlZkcGctcFNDOUFpTGlDOHJRMTFCZHdDSExLM2JzcWpuYmpZaTFkREhuN09pOGJ4TU1OR2ZnWTlHUjA0bVlaUHN6Rm5TY0h6ZGJ4Vk5hNWs3YVBDVVVDQ0ZDWVp0bzBOMVVlMWI5bQ?oc=5",
+      "publishedAt": "2026-12-11T04:51:08+00:00",
+      "summary": "报道指香港立法会通过更广泛的税收优惠安排，基金和家族办公室税优范围涵盖数字资产。",
+      "summaryZh": "报道指香港立法会通过更广泛的税收优惠安排，基金和家族办公室税优范围涵盖数字资产。",
+      "originalSummary": "Hong Kong Legislative Council Approves Broader Tax Concessions for Funds and Family Offices, Including Digital Assets Crowdfund Insider",
+      "impact": "将数字资产纳入基金和家族办公室税收优惠范围，可能提升香港对虚拟资产基金及相关财富管理架构的吸引力，但具体适用范围需以官方条文为准。",
+      "impactZh": "将数字资产纳入基金和家族办公室税收优惠范围，可能提升香港对虚拟资产基金及相关财富管理架构的吸引力，但具体适用范围需以官方条文为准。",
+      "score": 71
+    },
+    {
+      "title": "RCEP生效，协定内92%商品关税被削减",
+      "titleZh": "RCEP生效，协定内92%商品关税被削减",
+      "originalTitle": "World's largest free trade agreement RCEP kicks in, cutting tariffs for 92% of goods traded among parties",
+      "region": "新加坡",
+      "topic": "贸易与物流",
+      "source": "Singapore Economic Development Board (EDB)",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVFRubVBkLW1RVFVWOXc2U01jRkZIZFROQllqXzhlRjVjSmtPbFpyQjZZeHpJcHNHZ1dITnM3ZGlrell2V2Z5UlhZNUlEUEFMWlZhWXY4ZHgyU2p6Y1RkNm1OaHJNLXh2WklFYW1TZE9sR0c5WTNhQzJReFFoelRGQlM1bUhEdTZOaHlUcEdPMVdaU0F4bDZtMi1IYm40d0lFVlFPM3YtWVRYQ29wUGJ5RFZMRmYzYWhYcEY3RWtGU1hMLWtYcVFRMl8yZlZod2lKeWJZbGRxZkFxYlVUVnBQNw?oc=5",
+      "publishedAt": "2026-12-03T08:00:00+00:00",
+      "summary": "新加坡经济发展局指出，全球最大自贸协定RCEP生效后，协定内92%的商品贸易关税得到削减。",
+      "summaryZh": "新加坡经济发展局指出，全球最大自贸协定RCEP生效后，协定内92%的商品贸易关税得到削减。",
+      "originalSummary": "World's largest free trade agreement RCEP kicks in, cutting tariffs for 92% of goods traded among parties Singapore Economic Development Board (EDB)",
+      "impact": "RCEP关税削减可降低区域贸易成本并提升供应链联通性，对新加坡转口贸易、区域总部和跨境生产布局构成利好。",
+      "impactZh": "RCEP关税削减可降低区域贸易成本并提升供应链联通性，对新加坡转口贸易、区域总部和跨境生产布局构成利好。",
+      "score": 71
+    },
+    {
+      "title": "谢赫哈姆丹批准迪拜宗教基金新投资政策以促进资产增长",
+      "titleZh": "谢赫哈姆丹批准迪拜宗教基金新投资政策以促进资产增长",
+      "originalTitle": "Sheikh Hamdan approves Awqaf Dubai's new investment policy to boost asset growth",
+      "region": "阿联酋",
+      "topic": "主权基金",
+      "source": "The National",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbGxHRnUwenhXSmZ0aHh5U0MtY2NYX2VWX3ZBRHZoaEhZY2ItNGJvTjE2SF9WODZHOXJUWGxRcVY1Um5ZbGMycUdESkFxRFI3X2kyUjdTMmVXU3JoWmk3WFk2bHdXQ0VrbFhKMjV3dGt6Z3RRUU5nbG5OZVdvSlpaSTBrRHMwRnRjSmpHRDZJQjRNUkFNMG13X3VTemRrYU13Q3hMZ0pUY0E3Z1RCcXppZHFiQUU0bnltZ3hwUWJ2MFBsQVk1WV90U3lubWk?oc=5",
+      "publishedAt": "2026-12-07T17:55:46+00:00",
+      "summary": "阿联酋方面批准Awqaf Dubai新投资政策，旨在推动资产增长，反映海湾机构资金管理趋向积极化。",
+      "summaryZh": "阿联酋方面批准Awqaf Dubai新投资政策，旨在推动资产增长，反映海湾机构资金管理趋向积极化。",
+      "originalSummary": "Sheikh Hamdan approves Awqaf Dubai's new investment policy to boost asset growth The National",
+      "impact": "迪拜宗教基金投资政策调整显示海湾机构资金管理重视资产增长，可能影响其投资配置和外部资产管理合作机会。",
+      "impactZh": "迪拜宗教基金投资政策调整显示海湾机构资金管理重视资产增长，可能影响其投资配置和外部资产管理合作机会。",
+      "score": 71
+    },
+    {
+      "title": "在香港统筹管理整体投资组合",
+      "titleZh": "在香港统筹管理整体投资组合",
+      "originalTitle": "Seeing the whole portfolio in Hong Kong",
+      "region": "香港",
+      "topic": "贸易与物流",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcGNZOXp3SlFOOHRZclY5ODQybU5NSmF6WjZkNVZ5ZDVJRzJzV1g5c1dBODNIblkzSTJMY0twLXQwUEhrMlN4WUtxTGZ4NWlDWWN0c1VhZTJ6YlZpRHZ3NUxnelFtaDBWOWFqaGp3dHprR1RMYVZsWm5tTUViOG5jdENlTUFmR1dhZnpHQ0hGUGNuZldHWGtxZWp6d0JFTGxJNkJWSlIwNDE2UE0?oc=5",
+      "publishedAt": "2026-12-03T05:03:36+00:00",
+      "summary": "报道从整体投资组合视角关注香港作为财富与资产管理平台的作用。",
+      "summaryZh": "报道从整体投资组合视角关注香港作为财富与资产管理平台的作用。",
+      "originalSummary": "Seeing the whole portfolio in Hong Kong Bloomberg.com",
+      "impact": "该报道提示香港可作为统筹多资产组合的平台，有助于跨境投资者理解香港在财富管理中的平台功能。",
+      "impactZh": "该报道提示香港可作为统筹多资产组合的平台，有助于跨境投资者理解香港在财富管理中的平台功能。",
+      "score": 68
+    },
+    {
+      "title": "印尼提议以较高价格向新加坡出售绿色电力",
+      "titleZh": "印尼提议以较高价格向新加坡出售绿色电力",
+      "originalTitle": "Indonesia Proposes High Price for Green Power to Singapore",
+      "region": "新加坡",
+      "topic": "经济政策",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSzJtZ3RLRU5IS29qVlNNMWZHb3AyQl90dnZqN0hkQ09taHdOYXFnMExDYkpqcFg2b09Pd052UzV2VTJPY0xJaV9WbnBsLTJqeG1wTjhTV1hHY2stRGdVbjBoZ3lhRExRU0lxUFYtX3NQUlFrNTFINXlXRGJDVGlTMDJnUU9yUkRoY1FPNjVOWkJvdWtKWGI3T3hDYXFOUnluSjBjRWk1X19NR0NZcG52R2F2QQ?oc=5",
+      "publishedAt": "2026-12-04T08:00:00+00:00",
+      "summary": "彭博报道印尼向新加坡提出较高的绿色电力价格，涉及跨境绿电贸易与能源转型合作。",
+      "summaryZh": "彭博报道印尼向新加坡提出较高的绿色电力价格，涉及跨境绿电贸易与能源转型合作。",
+      "originalSummary": "Indonesia Proposes High Price for Green Power to Singapore Bloomberg.com",
+      "impact": "若印尼绿电报价偏高，可能推升新加坡跨境绿电采购成本，并影响东南亚绿色电力互联与能源转型项目的商业可行性。",
+      "impactZh": "若印尼绿电报价偏高，可能推升新加坡跨境绿电采购成本，并影响东南亚绿色电力互联与能源转型项目的商业可行性。",
+      "score": 68
+    },
+    {
+      "title": "香港家族办公室成为交易与招聘热点",
+      "titleZh": "香港家族办公室成为交易与招聘热点",
+      "originalTitle": "Hong Kong’s Family Offices Emerge as Hotbed for Deals, Hiring",
+      "region": "香港",
+      "topic": "经济政策",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeGwxbTdCNmFycHYtX21LRHN1Y0ZfU3NEYXdKb0p6NHA5Rml5dmxpV3VtZTBkYlVXWGVaTjBNWUFwcW9sdmRRSE5TQmZrV1VnbHRUcy15bUpXWUZ0cndycE1pdnVjMG01WFFsM3gwR3ZqS21LejFWMl9XaWtsUFhDWjNENWJpSWNZUVJPd3Rwa0VScnJRb08tNGZsX0JGOEtGbHhGbkZKTWJaM1pHeFhvM2ZSbXhnOG9oQ3l4Zg?oc=5",
+      "publishedAt": "2026-12-01T08:00:00+00:00",
+      "summary": "彭博报道称，香港家族办公室在交易和招聘方面日益活跃，成为市场关注热点。",
+      "summaryZh": "彭博报道称，香港家族办公室在交易和招聘方面日益活跃，成为市场关注热点。",
+      "originalSummary": "Hong Kong’s Family Offices Emerge as Hotbed for Deals, Hiring Bloomberg",
+      "impact": "香港家族办公室活跃度上升，可能带动并购、投资交易及财富管理人才需求，并增强香港作为家族办公室枢纽的市场认知。",
+      "impactZh": "香港家族办公室活跃度上升，可能带动并购、投资交易及财富管理人才需求，并增强香港作为家族办公室枢纽的市场认知。",
+      "score": 61
+    },
+    {
+      "title": "FOFO宣布与香港家族办公室达成600万美元定向增发",
+      "titleZh": "FOFO宣布与香港家族办公室达成600万美元定向增发",
+      "originalTitle": "FOFO Announces US$6.0 Million Private Placement at US$4.00 Per Share with Hong Kong Family Office",
+      "region": "香港",
+      "topic": "经济政策",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYzdkN1FfUXQtQlFqUk5QV21jdzhXa2wxMldFNnlfVlFhU3hULVZIcW1Ddlc5U3I1ZmhKRVRlYWNZLTkxaURoUTZWcVVjbDdTcE5uNHNTcm11dldrYWl3RE1BTF9Cc2xRODZVbmJLSFhidV85SXZ4WFhWaFYzM0E4NXdHX0p1RmVnMHpUeHNWYw?oc=5",
+      "publishedAt": "2026-12-02T08:00:00+00:00",
+      "summary": "FOFO披露以每股4美元向香港家族办公室进行600万美元私募配售，显示香港家族办公室参与跨境私募融资。",
+      "summaryZh": "FOFO披露以每股4美元向香港家族办公室进行600万美元私募配售，显示香港家族办公室参与跨境私募融资。",
+      "originalSummary": "FOFO Announces US$6.0 Million Private Placement at US$4.00 Per Share with Hong Kong Family Office Yahoo Finance",
+      "impact": "香港家族办公室参与美股上市公司定向增发，显示其跨境资本配置活跃，也为观察家族办公室直接交易能力提供案例。",
+      "impactZh": "香港家族办公室参与美股上市公司定向增发，显示其跨境资本配置活跃，也为观察家族办公室直接交易能力提供案例。",
+      "score": 61
+    },
+    {
+      "title": "香港投资入境计划带动财富规划需求",
+      "titleZh": "香港投资入境计划带动财富规划需求",
+      "originalTitle": "Hong Kong's investment entrant scheme drives demand for wealth planning",
+      "region": "香港",
+      "topic": "主权基金",
+      "source": "South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPN202aHZGMXF3M1lVVW1aRmxMRTJlTVJXM2c1X2w4dkxuUWs4OHZUS1dCVXpBdDFHVTM4WjUxamp4WVhxZTBudXJUNjBZSE1RM0Noend2VzFJUnpFQ19qbmhWNjZxOW9nd2JtM0wwM0F0Q0UzYmNYdFZmNldnampTTWVhck81RkJLR0lkQXFldFIwVEprYjl1TFRMTVJYUVppd3ZFRnMxelE3QjBfakllN0VnVFRicU1WSGJONm9hNTdNdldWd3VPWmhRMHB3LWo4Xzl4cWY3MVViRmNDOXhEN3UwU2hvdFp0bzVZSXhZbU01bEZHenc4bkkzUQ?oc=5",
+      "publishedAt": "2026-12-03T08:09:48+00:00",
+      "summary": "南华早报报道香港投资入境计划带动财富规划服务需求，成为家族办公室与财富管理生态的增量来源。",
+      "summaryZh": "南华早报报道香港投资入境计划带动财富规划服务需求，成为家族办公室与财富管理生态的增量来源。",
+      "originalSummary": "Hong Kong's investment entrant scheme drives demand for wealth planning South China Morning Post",
+      "impact": "香港投资入境计划可能推动合规、资产配置和家族财富规划服务需求，对本地家族办公室生态和专业服务形成支撑。",
+      "impactZh": "香港投资入境计划可能推动合规、资产配置和家族财富规划服务需求，对本地家族办公室生态和专业服务形成支撑。",
+      "score": 61
+    },
+    {
+      "title": "香港扩大基金经理附带权益税收减免",
+      "titleZh": "香港扩大基金经理附带权益税收减免",
+      "originalTitle": "Hong Kong expands carried interest tax relief for fund managers",
+      "region": "香港",
+      "topic": "税务与自由区",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMXZTdDV2WHJaeVh5a1NvT3RtRU9kQTJiM0g2ZGc1ei0yZDlwaWptclpULVprVnJUVXF4SDluY2tUMjZkYlE3TUFRSVpxSFZIajBEbm51Zm1wdDV5cGR4Y2FEejY3OHZCT19JM2NBVTNkMU9tV1hyOFA4eEVnRXM5RUVHcGd1cVU?oc=5",
+      "publishedAt": "2026-12-10T11:18:44+00:00",
+      "summary": "报道指香港扩大基金经理附带权益税收减免，进一步优化基金管理人的税务环境。",
+      "summaryZh": "报道指香港扩大基金经理附带权益税收减免，进一步优化基金管理人的税务环境。",
+      "originalSummary": "Hong Kong expands carried interest tax relief for fund managers Yahoo Finance",
+      "impact": "扩大附带权益税收减免有助于降低基金经理税务成本，可能提升香港作为私募基金和资产管理设立地的竞争力。",
+      "impactZh": "扩大附带权益税收减免有助于降低基金经理税务成本，可能提升香港作为私募基金和资产管理设立地的竞争力。",
+      "score": 61
+    },
+    {
+      "title": "新加坡的外国直接投资",
+      "titleZh": "新加坡的外国直接投资",
+      "originalTitle": "Foreign direct investment in Singapore",
+      "region": "新加坡",
+      "topic": "主权基金",
+      "source": "Pinsent Masons",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRWdqOF80NDQ0UUI3U2kxSmU1TXI2d01EWWF0X3VyRGVSemVseDhwdDRQVEZaZGItNGpMby00aXdjcFZtUGY1cTk0aG1wN194d2Y4OFE0VWhpd2FRb0loLWNaYi14YlkteFhHRDNySFVXeWVfelNCYmZGNHVHdkNYYW1WY0FzZUJq?oc=5",
+      "publishedAt": "2026-12-01T08:00:00+00:00",
+      "summary": "品诚梅森就新加坡外国直接投资相关制度进行介绍，属于跨境投资合规与准入环境类信息。",
+      "summaryZh": "品诚梅森就新加坡外国直接投资相关制度进行介绍，属于跨境投资合规与准入环境类信息。",
+      "originalSummary": "Foreign direct investment in Singapore Pinsent Masons",
+      "impact": "该类法律与监管概述有助于跨境企业评估新加坡外资准入与合规要求，但新闻列表未提供具体政策变化。",
+      "impactZh": "该类法律与监管概述有助于跨境企业评估新加坡外资准入与合规要求，但新闻列表未提供具体政策变化。",
+      "score": 61
+    },
+    {
+      "title": "从约束到合作：新加坡与东南亚的能源转型",
+      "titleZh": "从约束到合作：新加坡与东南亚的能源转型",
+      "originalTitle": "From Constraints to Cooperation: Singapore and Southeast Asia’s Energy Transition",
+      "region": "新加坡",
+      "topic": "能源与产业投资",
+      "source": "Singapore Economic Development Board (EDB)",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbFI3NV95WUdoR0lsSnhxQ09iY0JWY3hIMzBTeVZJSFRiQ1VjSlNnQUstYjNyMG5WX29VWnR4RVlWcnJVQWxfZXhvVW1oaXp5VUQxWHdLR2oyQm9Kaloxb0dqekxvS0pXcjNwY1lsNUlJTEZsNUNuVUU5RHhaS2FISjRLQm5yczd1MVQzdm9YRHRvNUZsZU1GTmJvMjBmS2QzS1pjaDF1UGFoTXFPS2xwRU92RFBJSkhSRnYwcg?oc=5",
+      "publishedAt": "2026-12-03T08:00:00+00:00",
+      "summary": "新加坡经济发展局从约束与合作角度讨论新加坡及东南亚能源转型，强调区域协作议题。",
+      "summaryZh": "新加坡经济发展局从约束与合作角度讨论新加坡及东南亚能源转型，强调区域协作议题。",
+      "originalSummary": "From Constraints to Cooperation: Singapore and Southeast Asia’s Energy Transition Singapore Economic Development Board (EDB)",
+      "impact": "新加坡与东南亚能源转型合作涉及跨境电力、绿色投资和区域减排安排，可能为相关基础设施与绿色项目带来机会。",
+      "impactZh": "新加坡与东南亚能源转型合作涉及跨境电力、绿色投资和区域减排安排，可能为相关基础设施与绿色项目带来机会。",
+      "score": 61
+    },
+    {
+      "title": "雅加达是否正走向与新加坡的全面贸易战",
+      "titleZh": "雅加达是否正走向与新加坡的全面贸易战",
+      "originalTitle": "Is Jakarta on the brink of a full-blown trade war with Singapore?",
+      "region": "新加坡",
+      "topic": "贸易与物流",
+      "source": "Indonesia at Melbourne",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZEMtWk9LSFE0blkzMTI2UzEzREtoYXByQ2lUaU9jQVRXRlRaUF9KSzBybW1Ya0NKTnhzeGhOVGhwOVJRQWtqN0hneVdiVVo4N2l1WnBUTVh0aUNKM2cwUlFfc1M4OElWRjVfWllZVzd1cE9NanZPUjFmaEttMmpELUZ4X0lvX2Y2UGl3QUxqMWE1eWcyLUFxMnNxVTE1VGtVbEJ0NVU4U2pZTndYeFE?oc=5",
+      "publishedAt": "2026-12-09T22:54:16+00:00",
+      "summary": "印尼观察文章提出雅加达与新加坡贸易关系是否趋于紧张的问题，涉及双边贸易摩擦风险。",
+      "summaryZh": "印尼观察文章提出雅加达与新加坡贸易关系是否趋于紧张的问题，涉及双边贸易摩擦风险。",
+      "originalSummary": "Is Jakarta on the brink of a full-blown trade war with Singapore? Indonesia at Melbourne",
+      "impact": "该评论提示印尼与新加坡贸易关系紧张的可能性，若摩擦升级，可能影响区域供应链、转口贸易和企业投资情绪，但目前仍属风险讨论。",
+      "impactZh": "该评论提示印尼与新加坡贸易关系紧张的可能性，若摩擦升级，可能影响区域供应链、转口贸易和企业投资情绪，但目前仍属风险讨论。",
+      "score": 61
+    },
+    {
+      "title": "新加坡与英国签署绿色经济框架，加强能源与气候合作",
+      "titleZh": "新加坡与英国签署绿色经济框架，加强能源与气候合作",
+      "originalTitle": "Singapore, UK ink green economy framework to bolster energy, climate collaboration",
+      "region": "新加坡",
+      "topic": "能源与产业投资",
+      "source": "Singapore Economic Development Board (EDB)",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWGttSExzZThkWENrS0hSUkJPYnZySzd3VXVJMjM4QzlVLWMxbW5DNnZLRE5uVHJvU1ZWTXYxS195NTVDSHNmU001MXByYnhTSzdJY0ZUNHpaOTJJSWstbDV6REtmNnp6cnFKZnVoanFJbGt3Nm5wNUhQclB0dG1wSXVEa2NuR3VCY1c2b1lhTWFKU2FEWTZpN1RrRi1tTHhGWHY2MUpaQl9XRzRieUFadFJtLVpyS0NKWFJVNWhn?oc=5",
+      "publishedAt": "2026-12-09T08:00:00+00:00",
+      "summary": "新加坡与英国建立绿色经济合作框架，重点涵盖能源与气候协作，为跨境绿色经济合作提供制度支撑。",
+      "summaryZh": "新加坡与英国建立绿色经济合作框架，重点涵盖能源与气候协作，为跨境绿色经济合作提供制度支撑。",
+      "originalSummary": "Singapore, UK ink green economy framework to bolster energy, climate collaboration Singapore Economic Development Board (EDB)",
+      "impact": "新英绿色经济框架可能促进绿色金融、低碳能源技术和气候相关项目合作，对跨境绿色投资和企业布局具有积极意义。",
+      "impactZh": "新英绿色经济框架可能促进绿色金融、低碳能源技术和气候相关项目合作，对跨境绿色投资和企业布局具有积极意义。",
+      "score": 61
+    },
+    {
+      "title": "黄循财：家族办公室可支持新加坡创新、可持续金融与慈善",
+      "titleZh": "黄循财：家族办公室可支持新加坡创新、可持续金融与慈善",
+      "originalTitle": "Family offices can support innovation, sustainable finance, philanthropy in S'pore: DPM Wong",
+      "region": "新加坡",
+      "topic": "贸易与物流",
+      "source": "Singapore Economic Development Board (EDB)",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVFE4UzNXQ3BXQ0JxalEtcGpFZ0xCa3J1aUx4VENWVlBkbFY0ckRMbENBRzA3S0NPT2tHWThNaFRXSzZqOHp3Nlk2N0UtZFBGUDQ1dWdWbjU3NWdZQWJ3M0tQRXh2aVY5OGUtNTNDVUJ2TER1SHhUdUh6WlZ0enp1YVRlWlFzRDB0ZGVHeVFQclFUS2RTN0VtdUMyQlhFQVVWcGU3SHNfMHlIYzNtbmthdXU3OGY3UkVfUmFqM1Nja2dEWE9seUtlV2ZXLXIyZw?oc=5",
+      "publishedAt": "2026-12-09T08:00:00+00:00",
+      "summary": "黄循财指出家族办公室可在新加坡创新、可持续金融和慈善领域发挥作用，显示政府重视家族办公室的多元功能。",
+      "summaryZh": "黄循财指出家族办公室可在新加坡创新、可持续金融和慈善领域发挥作用，显示政府重视家族办公室的多元功能。",
+      "originalSummary": "Family offices can support innovation, sustainable finance, philanthropy in S'pore: DPM Wong Singapore Economic Development Board (EDB)",
+      "impact": "新加坡政府表态支持家族办公室参与创新、可持续金融和慈善，可能强化新加坡作为区域家族办公室枢纽的政策吸引力。",
+      "impactZh": "新加坡政府表态支持家族办公室参与创新、可持续金融和慈善，可能强化新加坡作为区域家族办公室枢纽的政策吸引力。",
+      "score": 61
+    },
+    {
+      "title": "阿联酋修订税务程序法，加快审计并允许罚款和解",
+      "titleZh": "阿联酋修订税务程序法，加快审计并允许罚款和解",
+      "originalTitle": "UAE amends tax procedures law to speed up audits and allow penalty settlements",
+      "region": "阿联酋",
+      "topic": "税务与自由区",
+      "source": "The National",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWG92Zm9fMldwaGJaTTI0bFhqR01xQmRXdVJYOC15cWs3YkdNclJqa0xocVBQdjBlTEhWU1oyczJZcll1eVZpM29jUTFYaEF5NDRKQ21SbWJ2N3l0QmhrM0RMVmc5bWppaGc1aXNvVWJaeW0wWHh3RUlSS1A5QmVxTnp5azRYM1lPY0p4TTdNWXFSaXhKcXRWeVVCUTQ1cVlZWXpibFpkMjN0Z0xCUkt6UkxsbEFvWkptSlBXSkxOR0hIWXdfb1hpWUxRSlQtWmxIZUdwZGtn?oc=5",
+      "publishedAt": "2026-12-11T12:33:20+00:00",
+      "summary": "阿联酋修改税务程序法，重点包括加快审计流程和允许罚款和解安排，可能改善税务争议处理效率。",
+      "summaryZh": "阿联酋修改税务程序法，重点包括加快审计流程和允许罚款和解安排，可能改善税务争议处理效率。",
+      "originalSummary": "UAE amends tax procedures law to speed up audits and allow penalty settlements The National",
+      "impact": "阿联酋税务程序法修订可能提高审计效率和税务争议解决灵活性，对企业合规管理和税务确定性产生影响。",
+      "impactZh": "阿联酋税务程序法修订可能提高审计效率和税务争议解决灵活性，对企业合规管理和税务确定性产生影响。",
+      "score": 61
+    }
+  ],
+  "regions": [
+    {
+      "region": "香港",
+      "regionZh": "香港",
+      "storyCount": 9,
+      "keyThemes": [
+        "家族办公室生态",
+        "附带权益税收优惠",
+        "基金与数字资产税收安排",
+        "投资入境计划与财富规划"
+      ]
+    },
+    {
+      "region": "新加坡",
+      "regionZh": "新加坡",
+      "storyCount": 7,
+      "keyThemes": [
+        "RCEP与区域贸易",
+        "跨境绿色电力",
+        "绿色经济合作",
+        "家族办公室政策"
+      ]
+    },
+    {
+      "region": "阿联酋",
+      "regionZh": "阿联酋",
+      "storyCount": 2,
+      "keyThemes": [
+        "迪拜宗教基金投资政策",
+        "税务程序法修订"
+      ]
+    },
+    {
+      "region": "海湾国家",
+      "regionZh": "海湾国家",
+      "storyCount": 2,
+      "keyThemes": [
+        "机构资金管理",
+        "税务合规"
+      ]
+    }
+  ],
+  "analysis": [
+    {
+      "label": "香港税制",
+      "title": "香港以附带权益与基金税优强化资产管理中心功能",
+      "body": "新闻列表显示，香港在12月上旬集中推进基金、家族办公室及附带权益相关税制安排，立法会批准的优惠范围还涉及数字资产。多条报道相互印证，香港正通过税收工具降低基金管理人与家族办公室的运营成本，并提升基金架构设立的税务确定性。对跨境投资机构而言，需重点核对适用主体、资产范围和合规要求，但新闻列表未提供具体税率和适用条件。"
+    },
+    {
+      "label": "家族办公室",
+      "title": "香港与新加坡的家族办公室政策竞争延续",
+      "body": "香港方面，报道涉及家族办公室生态变化、交易与招聘活跃度、投资入境计划带动的财富规划需求，以及附带权益税优；新加坡方面，黄循财表示家族办公室可支持创新、可持续金融和慈善。两地政策都强调家族办公室的财富管理、投资和产业外溢功能，显示区域家族办公室枢纽竞争仍在延续。"
+    },
+    {
+      "label": "新加坡贸易与能源",
+      "title": "RCEP、跨境绿电与绿色经济框架构成新加坡区域合作主线",
+      "body": "新加坡相关新闻覆盖RCEP生效后92%协定内商品关税削减、印尼向新加坡提出较高绿电价格、新英绿色经济框架，以及新加坡与东南亚能源转型合作。贸易自由化与绿色能源合作并行，但跨境绿电价格和印尼与新加坡贸易摩擦讨论提示成本和双边关系风险仍需跟踪。"
+    },
+    {
+      "label": "阿联酋",
+      "title": "阿联酋机构投资与税务程序调整值得关注",
+      "body": "阿联酋方面，迪拜宗教基金新投资政策旨在促进资产增长，税务程序法修订则涉及加快审计和允许罚款和解。前者反映海湾机构资金管理趋向积极化，后者可能改善企业税务合规与争议处理效率。新闻列表未披露具体投资配置或罚款和解细则，应以后续官方文本为准。"
+    }
+  ],
+  "broadcastScript": {
+    "anchorName": "岚序",
+    "date": "2026-12-14",
+    "headline": "香港家族办公室与基金税制改革提速，新加坡推进贸易与绿色能源合作，阿联酋完善税务与机构投资政策",
+    "intro": "各位观众大家好，欢迎收看岚序财经。今天是2026年12月14日。接下来为您播报今日亚洲与海湾地区财经要点。",
+    "segments": [
+      {
+        "title": "今日概览",
+        "text": "本期新闻聚焦香港家族办公室生态与附带权益、基金及数字资产税收优惠；新加坡方面涉及RCEP、跨境绿色电力、绿色经济合作与家族办公室政策；阿联酋方面涉及迪拜宗教基金投资政策和税务程序法修订。整体显示区域财富管理、税务竞争、绿色能源合作与主权/机构资金配置是跨境投资关注重点。"
+      },
+      {
+        "title": "香港家族办公室正在如何转变",
+        "text": "第1条，香港香港家族办公室正在如何转变。彭博报道关注香港家族办公室生态的变化，新闻列表未提供更细数据或具体案例。影响方面，该报道提示香港家族办公室生态正在演变，可能影响跨境财富管理、交易与人才配置，但新闻列表未给出具体数据。"
+      },
+      {
+        "title": "香港通过对冲基金与家族办公室附带权益税收优惠",
+        "text": "第2条，香港香港通过对冲基金与家族办公室附带权益税收优惠。路透报道香港通过附带权益税收优惠，覆盖对冲基金和家族办公室，旨在提升香港资产管理吸引力。影响方面，附带权益税优可降低基金管理人员及家族办公室在香港运营的税务负担，增强香港与新加坡等财富管理中心竞争的吸引力。"
+      },
+      {
+        "title": "香港通过法案完善基金、家族办公室及附带权益税制",
+        "text": "第3条，香港香港通过法案完善基金、家族办公室及附带权益税制。安永指出香港通过相关法案，优化基金、家族办公室及附带权益的税收制度安排。影响方面，该法案反映香港持续优化基金与家族办公室税制，可能提高跨境基金架构设立的税务确定性，并强化香港资产管理中心功能。"
+      },
+      {
+        "title": "香港立法会批准更广泛的基金与家族办公室税收优惠，涵盖数字资产",
+        "text": "第4条，香港香港立法会批准更广泛的基金与家族办公室税收优惠，涵盖数字资产。报道指香港立法会通过更广泛的税收优惠安排，基金和家族办公室税优范围涵盖数字资产。影响方面，将数字资产纳入基金和家族办公室税收优惠范围，可能提升香港对虚拟资产基金及相关财富管理架构的吸引力，但具体适用范围需以官方条文为准。"
+      },
+      {
+        "title": "RCEP生效，协定内92%商品关税被削减",
+        "text": "第5条，新加坡RCEP生效，协定内92%商品关税被削减。新加坡经济发展局指出，全球最大自贸协定RCEP生效后，协定内92%的商品贸易关税得到削减。影响方面，RCEP关税削减可降低区域贸易成本并提升供应链联通性，对新加坡转口贸易、区域总部和跨境生产布局构成利好。"
+      }
+    ],
+    "outro": "今日重点，香港家族办公室与基金税制改革提速，新加坡推进贸易与绿色能源合作，阿联酋完善税务与机构投资政策。感谢收看岚序财经，我们明天见。"
+  }
+}
