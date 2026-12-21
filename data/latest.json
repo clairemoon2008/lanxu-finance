@@ -1,399 +1,221 @@
 {
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T00:00:00+00:00",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T07:00:55.005311Z",
   "status": "published",
-  "headline": "香港与海湾税制改革提速，新加坡面临贸易与增长考验",
-  "summary": "本期聚焦香港附带权益及基金税制优惠、新加坡贸易与增长风险，以及阿联酋税收程序与自由区规则调整。",
+  "headline": "香港税务与自由区动态：Reuters释放税务与企业落地相关信号",
+  "summary": "系统已完成抓取、去重和热度排序。配置 OpenAI API key 后，将自动生成更完整的中文摘要和热点解读。",
   "metrics": {
-    "storyCount": 18,
-    "sourceCount": 17,
-    "regionCounts": {
-      "香港": 6,
-      "新加坡": 5,
-      "阿联酋": 7
-    },
-    "topicCounts": {
-      "税务与自由区": 11,
-      "贸易与物流": 3,
-      "经济政策": 1,
-      "能源与产业投资": 1,
-      "主权基金": 2
-    },
-    "averageScore": 64.3,
-    "highScoreCount": 6,
-    "articles": 18,
+    "articles": 24,
     "regions": 4,
-    "hotspots": 4
+    "hotspots": 3
   },
   "topStories": [
     {
-      "title": "香港通过对冲基金与家族办公室附带权益税务优惠",
-      "titleZh": "香港通过对冲基金与家族办公室附带权益税务优惠",
+      "title": "香港税务与自由区动态：Reuters释放税务与企业落地相关信号",
+      "titleZh": "香港税务与自由区动态：Reuters释放税务与企业落地相关信号",
       "originalTitle": "Hong Kong passes carried interest tax break for hedge funds, family offices",
       "region": "香港",
       "topic": "税务与自由区",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVi1OR2ZRVmZpLXR6Um12ckMzS0Q1UVJYUE1hUWZfVkJMWXlJWGloNGR3QkF6STVieGNJV3R4b0RsZjdKNFpPMUZYOHFlc1VLY3pZbHo5Z0RfZHlrSU8ybl9HaHplR3M0Qmw2dVBsSk5INFdQRnQ2NC1ubThQNkhvX1VIWVFjd0VTaHJkdER5dTVZZkhnNVYzeS1kWmJxMmdPRE0wQktnRmR3ajNOMTM2TDNn?oc=5",
       "publishedAt": "2026-12-09T08:00:00+00:00",
-      "summary": "香港通过针对对冲基金和家族办公室的附带权益税务优惠安排。",
-      "summaryZh": "香港通过针对对冲基金和家族办公室的附带权益税务优惠安排。",
+      "summary": "这条来自 Reuters 的消息涉及香港的税务与自由区变化，适合继续跟踪其对政策、资本流动和企业决策的影响。原文标题：Hong Kong passes carried interest tax break for hedge funds, family offices",
+      "summaryZh": "这条来自 Reuters 的消息涉及香港的税务与自由区变化，适合继续跟踪其对政策、资本流动和企业决策的影响。原文标题：Hong Kong passes carried interest tax break for hedge funds, family offices",
       "originalSummary": "Hong Kong passes carried interest tax break for hedge funds, family offices Reuters",
-      "impact": "此举有助于提升香港作为基金及家族办公室枢纽的税务竞争力，具体适用条件仍以法案为准。",
-      "impactZh": "此举有助于提升香港作为基金及家族办公室枢纽的税务竞争力，具体适用条件仍以法案为准。",
+      "impact": "可能影响企业设立、区域总部选址和跨境税务安排。",
+      "impactZh": "可能影响企业设立、区域总部选址和跨境税务安排。",
       "score": 71
     },
     {
-      "title": "香港通过法案完善基金、家族办公室及附带权益税制",
-      "titleZh": "香港通过法案完善基金、家族办公室及附带权益税制",
-      "originalTitle": "Hong Kong passes bill to enhance tax regimes for funds, family offices and carried interest",
-      "region": "香港",
-      "topic": "税务与自由区",
-      "source": "EY",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQW5LNUV3cXFYY3dpR0h6M2VxM0h1a1FoMUR5WnkxVVBTbDFLSVNuMERXTWh0ejJPbFNsQmNmd3hOU0xLMkQ4bE5tbHQ3QTBFUzZ6Vi00Qm8yR0NJa25oUWtQcW96ZElnNFR2NGZqRDRHVzUtVVZaWjhJV05aZjFRTF81dEFGQ2RFZWNrWkFVOXc2bTRSWV9XRHZXeWppWTR0dlJrTEV3SVZQUzZxeXJHaDRFcE5GWndmT19tZ2FjWjUzNmtteWowOXdCVXMzdXJMcmRnSHFXRjlZT2lEZjUw?oc=5",
-      "publishedAt": "2026-12-10T08:00:00+00:00",
-      "summary": "香港通过法案，以完善基金、家族办公室及附带权益相关税制。",
-      "summaryZh": "香港通过法案，以完善基金、家族办公室及附带权益相关税制。",
-      "originalSummary": "Hong Kong passes bill to enhance tax regimes for funds, family offices and carried interest EY",
-      "impact": "税制明确性提升，跨境资产管理机构设点及架构安排需关注资格条件和合规要求。",
-      "impactZh": "税制明确性提升，跨境资产管理机构设点及架构安排需关注资格条件和合规要求。",
-      "score": 71
-    },
-    {
-      "title": "香港立法者将数字资产纳入基金与家族办公室税务优惠",
-      "titleZh": "香港立法者将数字资产纳入基金与家族办公室税务优惠",
-      "originalTitle": "Hong Kong Lawmakers Add Digital Assets to Tax Breaks for Funds and Family Offices",
-      "region": "香港",
-      "topic": "税务与自由区",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNHEtRllLYWVIT3FGaHFXY2FIblczVE1GU1RVSVZLR1M3eUNsNFcxYlpfQkk5ZUpBNTBWTG54N0RhSExkb3JWZUJSdGtqaUpWNUN5TlA4SGdMTVQwbGlpWEJESG4ydXo2MzFIU1RnT3N3N2NpajNGOVRSNS0xQTBHeWQtaF9DWDFGX1FDNFB4Y09WMkJYeGxRdF9BM24?oc=5",
-      "publishedAt": "2026-12-10T08:00:00+00:00",
-      "summary": "香港立法者将数字资产纳入基金和家族办公室可享有的税务优惠范围。",
-      "summaryZh": "香港立法者将数字资产纳入基金和家族办公室可享有的税务优惠范围。",
-      "originalSummary": "Hong Kong Lawmakers Add Digital Assets to Tax Breaks for Funds and Family Offices Yahoo Finance",
-      "impact": "数字资产投资的税务待遇更趋明确，可能影响资产管理机构和家族办公室的资产配置安排。",
-      "impactZh": "数字资产投资的税务待遇更趋明确，可能影响资产管理机构和家族办公室的资产配置安排。",
-      "score": 71
-    },
-    {
-      "title": "新闻综述：临港跨境数据传输、交易所涉房地产开发商指引及香港基金与家办税务优惠",
-      "titleZh": "新闻综述：临港跨境数据传输、交易所涉房地产开发商指引及香港基金与家办税务优惠",
-      "originalTitle": "In the News: Lin-gang Cross-Border Data Transfers; Bourses Guidelines for Property Developers; and Hong Kong's Tax Concessions for Funds and Family Offices",
-      "region": "香港",
-      "topic": "税务与自由区",
-      "source": "chinalawandpractice.com",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQQVcxd19JS0lKUnBzc0JfbmFoSmJtcmJ3ODBpdXI2VHp2UXFSdzk1NHhoZFJtVXhBYjFDOWFGWXlKdzU1eHhtMVFfNzl2cUJ5ci16d3FSd09FVkNGOE5aVER3dHRKeURNTDBoa05sVE9aOFFPRF8xN09iWXhocm1Tb3BuSVVTME05UmtCV1Y3OHg2TktJd2VQRnozOW96Y1ppRHVrQ1JEazJJT0pfejRjam5hSXI3a1dlTkNhV3V4Nm14Y3lnSFFKVi1SUzFiQzlqMHhkajh0N3dJLVFfZzA3dmlXUkQwUXVkWjBPM1VDNVZuTXZTZTJmVjRBQU41Zk9TdUQ3Z2U3dktFblhuQURYZjNkcXdNUW92SFRRZ21EcWZMMm1LekE?oc=5",
-      "publishedAt": "2026-12-17T08:37:40+00:00",
-      "summary": "新闻综述涉及临港跨境数据传输、交易所针对房地产开发商的指引，以及香港基金和家族办公室的税务优惠。",
-      "summaryZh": "新闻综述涉及临港跨境数据传输、交易所针对房地产开发商的指引，以及香港基金和家族办公室的税务优惠。",
-      "originalSummary": "In the News: Lin-gang Cross-Border Data Transfers; Bourses Guidelines for Property Developers; and Hong Kong's Tax Concessions for Funds and Family Offices chinalawandpractice.com",
-      "impact": "跨境数据、房地产融资指引及香港税务优惠需一并关注，相关规则可能影响跨境投资合规安排。",
-      "impactZh": "跨境数据、房地产融资指引及香港税务优惠需一并关注，相关规则可能影响跨境投资合规安排。",
-      "score": 71
-    },
-    {
-      "title": "香港基金、家族办公室与附带权益的优惠税制解读",
-      "titleZh": "香港基金、家族办公室与附带权益的优惠税制解读",
-      "originalTitle": "Hong Kong’s preferential tax regimes for funds, family offices and carried interest",
-      "region": "香港",
-      "topic": "税务与自由区",
-      "source": "Charles Russell Speechlys",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNQzdjNjJFb2xlMmswNDV5bHpKcllSenZPSUJsVFFac2lwb3ZuVVk0Y1gxM1ZPbDFtTDlYTFNmblJnanR3dFhmV0RVZXQ1dFBYN0hUdEp4VE95cUpZUUF5M2luTHV3MndRQ0VaX0VDTUlrUDZRZGJsaEYtMUR2NDE2VUZ1NWZMODJQTjhRSlB0UnZiVy1wbm84SWhUMlNwU19fcFVTN3hjNnZRTU56WU9takdvWFc3ZC15aURzTXR2MUdFLUQwYTlEQlY0ZDJGcVBuY3Q4UE0zdFExNmFwelJYdmN2dGwzaVNLNnRZbE05SEc5RzBaUlpmWjBHblRQdndKcW83RQ?oc=5",
-      "publishedAt": "2026-12-10T08:00:00+00:00",
-      "summary": "文章解读香港面向基金、家族办公室和附带权益的优惠税制。",
-      "summaryZh": "文章解读香港面向基金、家族办公室和附带权益的优惠税制。",
-      "originalSummary": "Hong Kong’s preferential tax regimes for funds, family offices and carried interest Charles Russell Speechlys",
-      "impact": "为跨境设点提供税制参考，但具体税务安排仍需结合基金架构和适用条件评估。",
-      "impactZh": "为跨境设点提供税制参考，但具体税务安排仍需结合基金架构和适用条件评估。",
-      "score": 71
-    },
-    {
-      "title": "马克·卡尼与新加坡贸易协议：是否具有约束力，特朗普关税又如何？",
-      "titleZh": "马克·卡尼与新加坡贸易协议：是否具有约束力，特朗普关税又如何？",
+      "title": "新加坡贸易与物流动态：Diplomacy and Law出现贸易、关税或物流相关变化",
+      "titleZh": "新加坡贸易与物流动态：Diplomacy and Law出现贸易、关税或物流相关变化",
       "originalTitle": "Mark Carney Trade Deal With Singapore: Is It Binding, and What About Trump's Tariffs?",
       "region": "新加坡",
       "topic": "贸易与物流",
       "source": "Diplomacy and Law",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9COVZMSWVlZDRfUVB4ejJrbGx0NXBTemdlNUhwdFdyUVNoVnZjeV9HQUhmTWJ5S0FmM0dZaTN0cGR2U2ZYVGZNZHlHNlZKUEhWcjVua0otTngzalU2N3hySGYxZkRlbC0tdW1xTVhpNU9GSEIyQkpXQ0pLbzQ4QW8?oc=5",
       "publishedAt": "2026-12-18T19:32:12+00:00",
-      "summary": "文章分析马克·卡尼与新加坡的贸易协议是否具有约束力，并讨论特朗普关税问题。",
-      "summaryZh": "文章分析马克·卡尼与新加坡的贸易协议是否具有约束力，并讨论特朗普关税问题。",
+      "summary": "这条来自 Diplomacy and Law 的消息涉及新加坡的贸易与物流变化，适合继续跟踪其对政策、资本流动和企业决策的影响。原文标题：Mark Carney Trade Deal With Singapore: Is It Binding, and What About Trump's Tariffs?",
+      "summaryZh": "这条来自 Diplomacy and Law 的消息涉及新加坡的贸易与物流变化，适合继续跟踪其对政策、资本流动和企业决策的影响。原文标题：Mark Carney Trade Deal With Singapore: Is It Binding, and What About Trump's Tariffs?",
       "originalSummary": "Mark Carney Trade Deal With Singapore: Is It Binding, and What About Trump's Tariffs? Diplomacy and Law",
-      "impact": "新加坡相关贸易安排的法律约束力及美国关税不确定性值得跨境贸易和投资主体关注。",
-      "impactZh": "新加坡相关贸易安排的法律约束力及美国关税不确定性值得跨境贸易和投资主体关注。",
+      "impact": "适合继续观察后续政策文件、监管公告和市场反应。",
+      "impactZh": "适合继续观察后续政策文件、监管公告和市场反应。",
       "score": 71
     },
     {
-      "title": "香港财经事务及库务局澄清扩大附带权益优惠税制提案",
-      "titleZh": "香港财经事务及库务局澄清扩大附带权益优惠税制提案",
-      "originalTitle": "Hong Kong FSTB Clarifies Proposal To Expand Preferential Tax Regime For Carried Interest",
+      "title": "阿联酋经济政策动态：Bloomberg.com出现经济政策相关变化",
+      "titleZh": "阿联酋经济政策动态：Bloomberg.com出现经济政策相关变化",
+      "originalTitle": "Goldman, JPMorgan and UBS Deepen UAE Wealth Push Despite War",
+      "region": "阿联酋",
+      "topic": "经济政策",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaXl3NFhMTHA3RjBSc0w1RUFLNUZodVM4TVU0Z0Z4VzVYR2dHdTFsOHFJclNDVTRNQUxnOGQzSEZUbG9DUzJ2b1FCTk1UNjFBSjRVUXJyWFpkZXA1WUN1dlpPb0VrdzhkbjVMYnc4WmJZODVJX0xsT2c3bXZkSy1vUFRpSGZ5MTBqZ0VkWjhLNjZMWG5RMmxXblZIX2tvRHhqOTF5a2VEREJwWkRiamhieklWczBEWUs4U3dodXV0NndpQ2s?oc=5",
+      "publishedAt": "2026-12-20T11:30:00+00:00",
+      "summary": "这条来自 Bloomberg.com 的消息涉及阿联酋的经济政策变化，适合继续跟踪其对政策、资本流动和企业决策的影响。原文标题：Goldman, JPMorgan and UBS Deepen UAE Wealth Push Despite War",
+      "summaryZh": "这条来自 Bloomberg.com 的消息涉及阿联酋的经济政策变化，适合继续跟踪其对政策、资本流动和企业决策的影响。原文标题：Goldman, JPMorgan and UBS Deepen UAE Wealth Push Despite War",
+      "originalSummary": "Goldman, JPMorgan and UBS Deepen UAE Wealth Push Despite War Bloomberg.com",
+      "impact": "适合继续观察后续政策文件、监管公告和市场反应。",
+      "impactZh": "适合继续观察后续政策文件、监管公告和市场反应。",
+      "score": 68
+    },
+    {
+      "title": "海湾国家税务与自由区动态：ESG News释放税务与企业落地相关信号",
+      "titleZh": "海湾国家税务与自由区动态：ESG News释放税务与企业落地相关信号",
+      "originalTitle": "Qatar Central Bank Issues Sustainable Finance Taxonomy Covering Nine Sectors",
+      "region": "海湾国家",
+      "topic": "税务与自由区",
+      "source": "ESG News",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WUzRnbm9uck9jSTdZcVhqUEdmWmJXd0RMWDIxZ18xOS13emFkVWFaVklBRlBmb1Zpb28tTnJIS19ReDhpOWo0a3FZTWJNUm85MjZGM1l6QzByNng2dnJScHlWX2daSjBXWU5aLWpVbld3TXdzLUxN?oc=5",
+      "publishedAt": "2026-12-21T06:08:35+00:00",
+      "summary": "这条来自 ESG News 的消息涉及海湾国家的税务与自由区变化，适合继续跟踪其对政策、资本流动和企业决策的影响。原文标题：Qatar Central Bank Issues Sustainable Finance Taxonomy Covering Nine Sectors",
+      "summaryZh": "这条来自 ESG News 的消息涉及海湾国家的税务与自由区变化，适合继续跟踪其对政策、资本流动和企业决策的影响。原文标题：Qatar Central Bank Issues Sustainable Finance Taxonomy Covering Nine Sectors",
+      "originalSummary": "Qatar Central Bank Issues Sustainable Finance Taxonomy Covering Nine Sectors ESG News",
+      "impact": "可能影响企业设立、区域总部选址和跨境税务安排。",
+      "impactZh": "可能影响企业设立、区域总部选址和跨境税务安排。",
+      "score": 71
+    },
+    {
+      "title": "香港税务与自由区动态：EY释放税务与企业落地相关信号",
+      "titleZh": "香港税务与自由区动态：EY释放税务与企业落地相关信号",
+      "originalTitle": "Hong Kong passes bill to enhance tax regimes for funds, family offices and carried interest",
       "region": "香港",
       "topic": "税务与自由区",
-      "source": "Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbEJjY1JUc0gtZ05NOUFkWHRnMWJCaGFBY3FpenNMbWdUQUg5T1c1Nll6SUdVYjd2a0U3T2ZFdWVTNEpXQi01dVVVTl9LNkdrU3lWb1V6bV9QdmtDbXNPRF85cGJlb3pROTlXcW8yVHkycjZXNXR3WGx1Y1o2Ul80d2hPeTFKVDAySlcxaUZKeGJSSVB0RGFqUHdrYzhBamtob2xzdjN2WXktdW45SjM3blY4Z3AwalFoZlFlUFpLMF9aYVhiaV9sZl9qMFBUa1R6NEdYc3Z2RV9IMi1pVWtrUWRNYWRUdG5fTi1WZA?oc=5",
-      "publishedAt": "2026-12-07T15:29:54+00:00",
-      "summary": "香港财经事务及库务局就扩大附带权益优惠税制的提案作出澄清。",
-      "summaryZh": "香港财经事务及库务局就扩大附带权益优惠税制的提案作出澄清。",
-      "originalSummary": "Hong Kong FSTB Clarifies Proposal To Expand Preferential Tax Regime For Carried Interest Legal 500",
-      "impact": "政策细节进一步明确，基金管理人需关注扩大优惠的适用条件和合规要求。",
-      "impactZh": "政策细节进一步明确，基金管理人需关注扩大优惠的适用条件和合规要求。",
-      "score": 61
-    },
-    {
-      "title": "三季度GDP强劲增长后，美国关税与芯片管制将如何威胁新加坡增长？",
-      "titleZh": "三季度GDP强劲增长后，美国关税与芯片管制将如何威胁新加坡增长？",
-      "originalTitle": "After Q3 GDP sprint, how will US tariffs and chip controls threaten Singapore growth?",
-      "region": "新加坡",
-      "topic": "经济政策",
-      "source": "The Malaysian Reserve",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOc3hFS3ktdk1yaVZYc0FLVlNUV1pqTzhtVDkyUnJMQjAwVUFEbnhKY0xVRm13R0lLV3JOWS04a1FHUWdSWFE2OUVEejBnQzdLcTBMZlZmbExXNFYtSThwZG5RQU9Tdl9qbnlnU1poTXU0S01TWVN1bnBsc3dnT2NvX3hWUG1Ub2tHQ1NYNzVjekxWamdFc1pQQXN6SkJ0ZV9WdEM4QVRjTWllNUZyRzJsQUJxTkZ6bVFyOEFHakZ1YWZ4bXZlZUE?oc=5",
-      "publishedAt": "2026-12-18T01:16:37+00:00",
-      "summary": "在第三季度GDP强劲增长之后，文章分析美国关税与芯片管制对新加坡增长构成的风险。",
-      "summaryZh": "在第三季度GDP强劲增长之后，文章分析美国关税与芯片管制对新加坡增长构成的风险。",
-      "originalSummary": "After Q3 GDP sprint, how will US tariffs and chip controls threaten Singapore growth? The Malaysian Reserve",
-      "impact": "新加坡增长前景受贸易政策和科技管制影响，外部风险值得关注。",
-      "impactZh": "新加坡增长前景受贸易政策和科技管制影响，外部风险值得关注。",
-      "score": 61
-    },
-    {
-      "title": "从制约到合作：新加坡与东南亚的能源转型",
-      "titleZh": "从制约到合作：新加坡与东南亚的能源转型",
-      "originalTitle": "From Constraints to Cooperation: Singapore and Southeast Asia’s Energy Transition",
-      "region": "新加坡",
-      "topic": "能源与产业投资",
-      "source": "Singapore Economic Development Board (EDB)",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbFI3NV95WUdoR0lsSnhxQ09iY0JWY3hIMzBTeVZJSFRiQ1VjSlNnQUstYjNyMG5WX29VWnR4RVlWcnJVQWxfZXhvVW1oaXp5VUQxWHdLR2oyQm9Kaloxb0dqekxvS0pXcjNwY1lsNUlJTEZsNUNuVUU5RHhaS2FISjRLQm5yczd1MVQzdm9YRHRvNUZsZU1GTmJvMjBmS2QzS1pjaDF1UGFoTXFPS2xwRU92RFBJSkhSRnYwcg?oc=5",
-      "publishedAt": "2026-12-13T08:00:00+00:00",
-      "summary": "文章探讨新加坡与东南亚能源转型如何从制约走向合作。",
-      "summaryZh": "文章探讨新加坡与东南亚能源转型如何从制约走向合作。",
-      "originalSummary": "From Constraints to Cooperation: Singapore and Southeast Asia’s Energy Transition Singapore Economic Development Board (EDB)",
-      "impact": "区域能源转型合作可能影响相关产业投资和能源项目布局。",
-      "impactZh": "区域能源转型合作可能影响相关产业投资和能源项目布局。",
-      "score": 61
-    },
-    {
-      "title": "新加坡金管局与NFRA在新加坡圆桌会上深化监管合作",
-      "titleZh": "新加坡金管局与NFRA在新加坡圆桌会上深化监管合作",
-      "originalTitle": "MAS and NFRA deepen supervisory cooperation in Singapore roundtable",
-      "region": "新加坡",
-      "topic": "贸易与物流",
-      "source": "Traders Union",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd0k5RzFlenhVM3RLSWZ2d2ZIX1M4cUtTOVk1ajZqcEYtZm9CZU5RdEFQbHJOYldldlpKWGxCTTdXcHU4RGYyOE5LRUNhVGNDVDNsQkRYV0ZxVHF5NFdFLWJiUzBfUU9Db0tVUVRmUVB1NERUN3hiR2JCbjhxX1M1WFZ1NkE2ZnRwcUtyNG51Wlc3SmFVQlltQ0JFeUdhSWpoMS1KQmhxYnRyeTdG?oc=5",
-      "publishedAt": "2026-12-07T08:00:00+00:00",
-      "summary": "新加坡金管局与NFRA在新加坡圆桌会议上深化监管合作。",
-      "summaryZh": "新加坡金管局与NFRA在新加坡圆桌会议上深化监管合作。",
-      "originalSummary": "MAS and NFRA deepen supervisory cooperation in Singapore roundtable Traders Union",
-      "impact": "跨境监管合作加强，金融机构需关注两地合规协调与信息共享要求。",
-      "impactZh": "跨境监管合作加强，金融机构需关注两地合规协调与信息共享要求。",
-      "score": 61
-    },
-    {
-      "title": "雅加达是否濒临与新加坡爆发全面贸易战？",
-      "titleZh": "雅加达是否濒临与新加坡爆发全面贸易战？",
-      "originalTitle": "Is Jakarta on the brink of a full-blown trade war with Singapore?",
-      "region": "新加坡",
-      "topic": "贸易与物流",
-      "source": "Indonesia at Melbourne",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZEMtWk9LSFE0blkzMTI2UzEzREtoYXByQ2lUaU9jQVRXRlRaUF9KSzBybW1Ya0NKTnhzeGhOVGhwOVJRQWtqN0hneVdiVVo4N2l1WnBUTVh0aUNKM2cwUlFfc1M4OElWRjVfWllZVzd1cE9NanZPUjFmaEttMmpELUZ4X0lvX2Y2UGl3QUxqMWE1eWcyLUFxMnNxVTE1VGtVbEJ0NVU4U2pZTndYeFE?oc=5",
+      "source": "EY",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQW5LNUV3cXFYY3dpR0h6M2VxM0h1a1FoMUR5WnkxVVBTbDFLSVNuMERXTWh0ejJPbFNsQmNmd3hOU0xLMkQ4bE5tbHQ3QTBFUzZ6Vi00Qm8yR0NJa25oUWtQcW96ZElnNFR2NGZqRDRHVzUtVVZaWjhJV05aZjFRTF81dEFGQ2RFZWNrWkFVOXc2bTRSWV9XRHZXeWppWTR0dlJrTEV3SVZQUzZxeXJHaDRFcE5GWndmT19tZ2FjWjUzNmtteWowOXdCVXMzdXJMcmRnSHFXRjlZT2lEZjUw?oc=5",
       "publishedAt": "2026-12-10T08:00:00+00:00",
-      "summary": "文章分析雅加达是否正走向与新加坡的全面贸易战。",
-      "summaryZh": "文章分析雅加达是否正走向与新加坡的全面贸易战。",
-      "originalSummary": "Is Jakarta on the brink of a full-blown trade war with Singapore? Indonesia at Melbourne",
-      "impact": "新加坡与印尼之间的贸易摩擦风险值得关注，但该报道属于分析性讨论。",
-      "impactZh": "新加坡与印尼之间的贸易摩擦风险值得关注，但该报道属于分析性讨论。",
-      "score": 61
+      "summary": "这条来自 EY 的消息涉及香港的税务与自由区变化，适合继续跟踪其对政策、资本流动和企业决策的影响。原文标题：Hong Kong passes bill to enhance tax regimes for funds, family offices and carried interest",
+      "summaryZh": "这条来自 EY 的消息涉及香港的税务与自由区变化，适合继续跟踪其对政策、资本流动和企业决策的影响。原文标题：Hong Kong passes bill to enhance tax regimes for funds, family offices and carried interest",
+      "originalSummary": "Hong Kong passes bill to enhance tax regimes for funds, family offices and carried interest EY",
+      "impact": "可能影响企业设立、区域总部选址和跨境税务安排。",
+      "impactZh": "可能影响企业设立、区域总部选址和跨境税务安排。",
+      "score": 71
     },
     {
-      "title": "超越税收优势：阿联酋与沙特15%全球最低税对企业意味着什么",
-      "titleZh": "超越税收优势：阿联酋与沙特15%全球最低税对企业意味着什么",
-      "originalTitle": "Beyond the tax advantage: What the UAE and Saudi Arabia’s 15% global minimum tax means for businesses",
-      "region": "阿联酋",
+      "title": "香港税务与自由区动态：Yahoo Finance释放税务与企业落地相关信号",
+      "titleZh": "香港税务与自由区动态：Yahoo Finance释放税务与企业落地相关信号",
+      "originalTitle": "Hong Kong Lawmakers Add Digital Assets to Tax Breaks for Funds and Family Offices",
+      "region": "香港",
       "topic": "税务与自由区",
-      "source": "Arabian Business",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMjlBd2VTWGFGY3N6T0RndDNnTGE1TkFwUjREbkprTXo5V01ESzdOQzQwVU9ZUk8tbHRKQWtqeE9WTW9ZSWl0YUV0dGxMTGp5M2NscE9HNHJ4V3A5T2xJRS04Wjd6MWxrNVFtamFKbDFnRjBkb3JfalVCYVR4aHVKZGRsWWNXTm8?oc=5",
-      "publishedAt": "2026-12-16T05:00:00+00:00",
-      "summary": "文章分析阿联酋和沙特15%全球最低税对企业的影响，讨论其超越传统税收优势的含义。",
-      "summaryZh": "文章分析阿联酋和沙特15%全球最低税对企业的影响，讨论其超越传统税收优势的含义。",
-      "originalSummary": "Beyond the tax advantage: What the UAE and Saudi Arabia’s 15% global minimum tax means for businesses Arabian Business",
-      "impact": "海湾地区企业的税务成本和合规架构可能面临调整，跨境投资者需关注最低税规则影响。",
-      "impactZh": "海湾地区企业的税务成本和合规架构可能面临调整，跨境投资者需关注最低税规则影响。",
-      "score": 61
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNHEtRllLYWVIT3FGaHFXY2FIblczVE1GU1RVSVZLR1M3eUNsNFcxYlpfQkk5ZUpBNTBWTG54N0RhSExkb3JWZUJSdGtqaUpWNUN5TlA4SGdMTVQwbGlpWEJESG4ydXo2MzFIU1RnT3N3N2NpajNGOVRSNS0xQTBHeWQtaF9DWDFGX1FDNFB4Y09WMkJYeGxRdF9BM24?oc=5",
+      "publishedAt": "2026-12-10T08:00:00+00:00",
+      "summary": "这条来自 Yahoo Finance 的消息涉及香港的税务与自由区变化，适合继续跟踪其对政策、资本流动和企业决策的影响。原文标题：Hong Kong Lawmakers Add Digital Assets to Tax Breaks for Funds and Family Offices",
+      "summaryZh": "这条来自 Yahoo Finance 的消息涉及香港的税务与自由区变化，适合继续跟踪其对政策、资本流动和企业决策的影响。原文标题：Hong Kong Lawmakers Add Digital Assets to Tax Breaks for Funds and Family Offices",
+      "originalSummary": "Hong Kong Lawmakers Add Digital Assets to Tax Breaks for Funds and Family Offices Yahoo Finance",
+      "impact": "可能影响企业设立、区域总部选址和跨境税务安排。",
+      "impactZh": "可能影响企业设立、区域总部选址和跨境税务安排。",
+      "score": 71
     },
     {
-      "title": "阿联酋修订税收程序法：加快审计并允许罚款和解",
-      "titleZh": "阿联酋修订税收程序法：加快审计并允许罚款和解",
-      "originalTitle": "UAE amends tax procedures law to speed up audits and allow penalty settlements",
-      "region": "阿联酋",
+      "title": "香港税务与自由区动态：chinalawandpractice.com释放税务与企业落地相关信号",
+      "titleZh": "香港税务与自由区动态：chinalawandpractice.com释放税务与企业落地相关信号",
+      "originalTitle": "In the News: Lin-gang Cross-Border Data Transfers; Bourses Guidelines for Property Developers; and Hong Kong's Tax Concessions for Funds and Family Offices",
+      "region": "香港",
       "topic": "税务与自由区",
-      "source": "The National",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWG92Zm9fMldwaGJaTTI0bFhqR01xQmRXdVJYOC15cWs3YkdNclJqa0xocVBQdjBlTEhWU1oyczJZcll1eVZpM29jUTFYaEF5NDRKQ21SbWJ2N3l0QmhrM0RMVmc5bWppaGc1aXNvVWJaeW0wWHh3RUlSS1A5QmVxTnp5azRYM1lPY0p4TTdNWXFSaXhKcXRWeVVCUTQ1cVlZWXpibFpkMjN0Z0xCUkt6UkxsbEFvWkptSlBXSkxOR0hIWXdfb1hpWUxRSlQtWmxIZUdwZGtn?oc=5",
-      "publishedAt": "2026-12-11T08:00:00+00:00",
-      "summary": "阿联酋修订税收程序法，以加快税务审计并允许罚款和解。",
-      "summaryZh": "阿联酋修订税收程序法，以加快税务审计并允许罚款和解。",
-      "originalSummary": "UAE amends tax procedures law to speed up audits and allow penalty settlements The National",
-      "impact": "税务审计效率提高，企业需关注税务争议和解机制及相应合规安排。",
-      "impactZh": "税务审计效率提高，企业需关注税务争议和解机制及相应合规安排。",
-      "score": 61
+      "source": "chinalawandpractice.com",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQQVcxd19JS0lKUnBzc0JfbmFoSmJtcmJ3ODBpdXI2VHp2UXFSdzk1NHhoZFJtVXhBYjFDOWFGWXlKdzU1eHhtMVFfNzl2cUJ5ci16d3FSd09FVkNGOE5aVER3dHRKeURNTDBoa05sVE9aOFFPRF8xN09iWXhocm1Tb3BuSVVTME05UmtCV1Y3OHg2TktJd2VQRnozOW96Y1ppRHVrQ1JEazJJT0pfejRjam5hSXI3a1dlTkNhV3V4Nm14Y3lnSFFKVi1SUzFiQzlqMHhkajh0N3dJLVFfZzA3dmlXUkQwUXVkWjBPM1VDNVZuTXZTZTJmVjRBQU41Zk9TdUQ3Z2U3dktFblhuQURYZjNkcXdNUW92SFRRZ21EcWZMMm1LekE?oc=5",
+      "publishedAt": "2026-12-17T08:37:40+00:00",
+      "summary": "这条来自 chinalawandpractice.com 的消息涉及香港的税务与自由区变化，适合继续跟踪其对政策、资本流动和企业决策的影响。原文标题：In the News: Lin-gang Cross-Border Data Transfers; Bourses Guidelines for Property Developers; and Hong Kong's Tax Concessions for Funds and Family Offices",
+      "summaryZh": "这条来自 chinalawandpractice.com 的消息涉及香港的税务与自由区变化，适合继续跟踪其对政策、资本流动和企业决策的影响。原文标题：In the News: Lin-gang Cross-Border Data Transfers; Bourses Guidelines for Property Developers; and Hong Kong's Tax Concessions for Funds and Family Offices",
+      "originalSummary": "In the News: Lin-gang Cross-Border Data Transfers; Bourses Guidelines for Property Developers; and Hong Kong's Tax Concessions for Funds and Family Offices chinalawandpractice.com",
+      "impact": "可能影响企业设立、区域总部选址和跨境税务安排。",
+      "impactZh": "可能影响企业设立、区域总部选址和跨境税务安排。",
+      "score": 71
     },
     {
-      "title": "阿联酋发布联邦法令修订税收程序立法",
-      "titleZh": "阿联酋发布联邦法令修订税收程序立法",
-      "originalTitle": "UAE issues federal decree-law amending tax procedures legislation",
-      "region": "阿联酋",
+      "title": "香港税务与自由区动态：Charles Russell Speechlys释放税务与企业落地相关信号",
+      "titleZh": "香港税务与自由区动态：Charles Russell Speechlys释放税务与企业落地相关信号",
+      "originalTitle": "Hong Kong’s preferential tax regimes for funds, family offices and carried interest",
+      "region": "香港",
       "topic": "税务与自由区",
-      "source": "Zawya",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVEV3RlZZbzV4U2pNUzlXQURINFFMR0RKdDNFWUtIQ3Q5b2UzYVplNVZlTUM5c1J6bE0wSW45WjRPVjgtTkkyLW04bmFnamZiTmk2aFVpdEdqSzBSZURvMk9uM051ckdWV3FtX1RSNTNFd1NraUh4Wm91ajctRGZ1Q2g3eUlnZlBxdzd6REtpaVd1ZnlTMnpCdnhhaG4xVTBjalFtQjZHTmxyUQ?oc=5",
-      "publishedAt": "2026-12-11T08:00:00+00:00",
-      "summary": "阿联酋发布联邦法令，对税收程序立法进行修订。",
-      "summaryZh": "阿联酋发布联邦法令，对税收程序立法进行修订。",
-      "originalSummary": "UAE issues federal decree-law amending tax procedures legislation Zawya",
-      "impact": "税收程序规则更新，企业税务合规和争议处理需及时跟进。",
-      "impactZh": "税收程序规则更新，企业税务合规和争议处理需及时跟进。",
-      "score": 61
-    },
-    {
-      "title": "IRH矿业部门面临12亿美元诉讼；AWS推进200亿迪拉姆阿联酋投资计划",
-      "titleZh": "IRH矿业部门面临12亿美元诉讼；AWS推进200亿迪拉姆阿联酋投资计划",
-      "originalTitle": "IRH’s mining arm faces USD 1.2 bn lawsuit + AWS pushes ahead with plans for AED 20 bn UAE investment",
-      "region": "阿联酋",
-      "topic": "主权基金",
-      "source": "EnterpriseAM",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY0h3UlRrX1Z2bzZSVFViTm9ObllERThUN1hLaGtQc25BRjVGcExTTUJDVFBNWHUxMjQySzYwQ1FwdXF6QkppOGVHNG96OUhDNXZtMzBONEpJMXNybTRYVlFsdWNOQVYtb1RyRHM5TTIxang5MDN0Skk5akFtZnhPUEZHdXk5cE5RcGxqTDRtbzF6QzZieTd3MldNenVjZG1MOGg3eDhabDRqSFowQlJnVkJkZ1JXV2VFQTJZQ055UVJNcWZRMFlOWmdCSHFaS20welBCaw?oc=5",
-      "publishedAt": "2026-12-13T22:00:00+00:00",
-      "summary": "报道提及IRH矿业部门面临12亿美元诉讼，以及AWS推进200亿迪拉姆的阿联酋投资计划。",
-      "summaryZh": "报道提及IRH矿业部门面临12亿美元诉讼，以及AWS推进200亿迪拉姆的阿联酋投资计划。",
-      "originalSummary": "IRH’s mining arm faces USD 1.2 bn lawsuit + AWS pushes ahead with plans for AED 20 bn UAE investment EnterpriseAM",
-      "impact": "大型诉讼与科技投资计划同时出现，反映阿联酋相关资本和项目动态值得关注。",
-      "impactZh": "大型诉讼与科技投资计划同时出现，反映阿联酋相关资本和项目动态值得关注。",
-      "score": 61
-    },
-    {
-      "title": "阿联酋法律改革：2026年社交媒体、税务与法院将发生重大变化",
-      "titleZh": "阿联酋法律改革：2026年社交媒体、税务与法院将发生重大变化",
-      "originalTitle": "UAE law reform: Major changes to social media, taxes and courts in 2026",
-      "region": "阿联酋",
-      "topic": "税务与自由区",
-      "source": "Arabian Business",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbHgzbFhrR21mMjk4Rm9Kd3ZkQkVjMS1FMUN6UF91Rjhva011VHlKaFcyMWZGcEY4bFZCcHluY1hVb2xQNnNoa09ucFJ1RFctblhXZzZDYnNVUldZRjFDMlpaVERsaDJFMEoxRmR4a0dGWDhjSlFVRmNBV0hZaUYyNWNQQlQwaWkzaGx3ajNULXdReFhOMWJRMnpkZC1pLUtWalYzU0xGczN5Njc4?oc=5",
-      "publishedAt": "2026-12-17T10:20:43+00:00",
-      "summary": "阿联酋法律改革涉及2026年社交媒体、税务和法院的重大变化。",
-      "summaryZh": "阿联酋法律改革涉及2026年社交媒体、税务和法院的重大变化。",
-      "originalSummary": "UAE law reform: Major changes to social media, taxes and courts in 2026 Arabian Business",
-      "impact": "企业需关注税务与司法规则变化对运营合规和争议解决的影响。",
-      "impactZh": "企业需关注税务与司法规则变化对运营合规和争议解决的影响。",
-      "score": 61
-    },
-    {
-      "title": "阿联酋宣布新法放宽大陆与金融自由区之间的限制",
-      "titleZh": "阿联酋宣布新法放宽大陆与金融自由区之间的限制",
-      "originalTitle": "UAE announces new law to ease restrictions between mainland and financial free zones",
-      "region": "阿联酋",
-      "topic": "税务与自由区",
-      "source": "Pinsent Masons",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUXJRa2tneXhzc0JfdmY0RFJ1NTN0cEtKd0ZaajJOT1ExWTNqQ0RSTjlWcDlEbktKVE9Kd0JpeWh0RUNaSUxvdWUwUUJOa0kwNElmNGpDRERVR3d6aDJ6ejBOR2lmdXJ0ckxLU2Vid1VDNUlqVmo1RHQ2aDdWLUZMS1I4MzNKRmgxNmM3cnhGQzQxa0hiZFpWdm5aU1lKQ0Y0bU1OcHBGSEtXdlAxTlAwaGI5Q0F0Y0xFQUZQdkRtYlpOSUNTZGc?oc=5",
-      "publishedAt": "2026-12-11T15:44:51+00:00",
-      "summary": "阿联酋宣布新法，放宽大陆地区与金融自由区之间的限制。",
-      "summaryZh": "阿联酋宣布新法，放宽大陆地区与金融自由区之间的限制。",
-      "originalSummary": "UAE announces new law to ease restrictions between mainland and financial free zones Pinsent Masons",
-      "impact": "自由区与大陆业务联通便利化，跨境架构和业务安排可能更趋灵活。",
-      "impactZh": "自由区与大陆业务联通便利化，跨境架构和业务安排可能更趋灵活。",
-      "score": 61
-    },
-    {
-      "title": "SHUAA Capital在阿联酋探索基于区块链的投资产品",
-      "titleZh": "SHUAA Capital在阿联酋探索基于区块链的投资产品",
-      "originalTitle": "SHUAA Capital explores blockchain-based investment products in UAE",
-      "region": "阿联酋",
-      "topic": "主权基金",
-      "source": "Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUFdKbVBrWlRrT25FTEN0U2VZcF80d1lfcTFCbnN4Y19rRG91TFFqbDhCMEJrU3N5aXE2ZTNyWV9vS3hjWUxpN0dQbGF1WTVpX0o2WW1oVzJtU0ZVRHFZTThuUnJ3VGRtcFFFT0xURDl6QWtaVVh2VnQyek1oSS1BdUItZHdPc3ZxRzZLUmV2Y1hQUmNFWmhuOFlHeXVQLTFPR2V4S01tS1Vlb3NFVzlUeFNRVWIxMTDSAcoBQVVfeXFMT0RkcGNSZ3A4WklKVWFHMEJybUtrRy1NQmQ1UUVNUV9Sci1lZi1yVzZ5Y2dHRlNUd0NrbWJ1anV6azE2Z2g0TDlySDlNMEc5OC1ld3NfS0s3elpjTFpoT3BoaTVtbjVaX0dObmQ3bFR5UkJUenVEUzVrLVFzZXFocGVHYjQwUk9kNElQbXRZQTdIanZFQ1pqRnhOUUxRR1JBa0JfUFVzVWY5dWk2NW0yOXdkOHZfUDRzYV9ES3ZveWMzYmlMaFlIa1lxUQ?oc=5",
-      "publishedAt": "2026-12-15T13:08:30+00:00",
-      "summary": "SHUAA Capital在阿联酋探索推出基于区块链的投资产品。",
-      "summaryZh": "SHUAA Capital在阿联酋探索推出基于区块链的投资产品。",
-      "originalSummary": "SHUAA Capital explores blockchain-based investment products in UAE Gulf News",
-      "impact": "数字资产产品探索反映阿联酋金融创新动向，相关监管适用仍待观察。",
-      "impactZh": "数字资产产品探索反映阿联酋金融创新动向，相关监管适用仍待观察。",
-      "score": 61
+      "source": "Charles Russell Speechlys",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNQzdjNjJFb2xlMmswNDV5bHpKcllSenZPSUJsVFFac2lwb3ZuVVk0Y1gxM1ZPbDFtTDlYTFNmblJnanR3dFhmV0RVZXQ1dFBYN0hUdEp4VE95cUpZUUF5M2luTHV3MndRQ0VaX0VDTUlrUDZRZGJsaEYtMUR2NDE2VUZ1NWZMODJQTjhRSlB0UnZiVy1wbm84SWhUMlNwU19fcFVTN3hjNnZRTU56WU9takdvWFc3ZC15aURzTXR2MUdFLUQwYTlEQlY0ZDJGcVBuY3Q4UE0zdFExNmFwelJYdmN2dGwzaVNLNnRZbE05SEc5RzBaUlpmWjBHblRQdndKcW83RQ?oc=5",
+      "publishedAt": "2026-12-10T08:00:00+00:00",
+      "summary": "这条来自 Charles Russell Speechlys 的消息涉及香港的税务与自由区变化，适合继续跟踪其对政策、资本流动和企业决策的影响。原文标题：Hong Kong’s preferential tax regimes for funds, family offices and carried interest",
+      "summaryZh": "这条来自 Charles Russell Speechlys 的消息涉及香港的税务与自由区变化，适合继续跟踪其对政策、资本流动和企业决策的影响。原文标题：Hong Kong’s preferential tax regimes for funds, family offices and carried interest",
+      "originalSummary": "Hong Kong’s preferential tax regimes for funds, family offices and carried interest Charles Russell Speechlys",
+      "impact": "可能影响企业设立、区域总部选址和跨境税务安排。",
+      "impactZh": "可能影响企业设立、区域总部选址和跨境税务安排。",
+      "score": 71
     }
   ],
   "regions": [
     {
-      "region": "香港",
-      "storyCount": 6,
-      "focus": "基金、家族办公室及附带权益税制；数字资产纳入优惠范围",
-      "summary": "香港通过相关法案并澄清扩大附带权益优惠税制提案，税制确定性有所提升。"
+      "name": "香港",
+      "items": [
+        "香港税务与自由区动态：Reuters释放税务与企业落地相关信号",
+        "香港税务与自由区动态：EY释放税务与企业落地相关信号",
+        "香港税务与自由区动态：Yahoo Finance释放税务与企业落地相关信号",
+        "香港税务与自由区动态：chinalawandpractice.com释放税务与企业落地相关信号"
+      ]
     },
     {
-      "region": "新加坡",
-      "storyCount": 5,
-      "focus": "贸易协议约束力、美国关税与芯片管制、能源转型及监管合作",
-      "summary": "新加坡面临外部贸易与科技管制变量，同时推进区域能源转型和监管合作。"
+      "name": "新加坡",
+      "items": [
+        "新加坡贸易与物流动态：Diplomacy and Law出现贸易、关税或物流相关变化"
+      ]
     },
     {
-      "region": "阿联酋",
-      "storyCount": 7,
-      "focus": "税收程序修订、联邦法令、自由区限制放宽、全球最低税及投资动态",
-      "summary": "阿联酋密集调整税收程序与自由区规则，并出现区块链投资和大型科技投资计划。"
+      "name": "阿联酋",
+      "items": [
+        "阿联酋经济政策动态：Bloomberg.com出现经济政策相关变化"
+      ]
     },
     {
-      "region": "海湾国家",
-      "storyCount": 1,
-      "focus": "阿联酋与沙特15%全球最低税",
-      "summary": "该报道以阿联酋和沙特为例讨论全球最低税对企业的影响，与阿联酋条目存在重叠。"
+      "name": "海湾国家",
+      "items": [
+        "海湾国家税务与自由区动态：ESG News释放税务与企业落地相关信号"
+      ]
     }
   ],
   "analysis": [
     {
-      "label": "香港税制",
-      "title": "香港将数字资产纳入基金与家族办公室税务优惠",
-      "body": "新闻列表显示，香港已通过完善基金、家族办公室及附带权益税制的法案，并将数字资产纳入相关税务优惠范围；财经事务及库务局还就扩大附带权益优惠税制的提案作出澄清。对于跨境资产管理和家族办公室而言，税制确定性提升是主要信号，但具体适用仍需关注资格条件和合规要求。"
+      "label": "税务与自由区",
+      "title": "香港：香港税务与自由区动态：Reuters释放税务与企业落地相关信号",
+      "body": "可能影响企业设立、区域总部选址和跨境税务安排。"
     },
     {
-      "label": "新加坡",
-      "title": "贸易协议、关税与芯片管制构成新加坡外部变量",
-      "body": "新闻列表显示，新加坡同时面临多项外部议题：马克·卡尼与新加坡贸易协议的约束力讨论、美国关税与芯片管制对增长的风险、与雅加达贸易摩擦的分析，以及区域能源转型合作和MAS与NFRA监管合作。整体看，贸易与科技政策不确定性是新加坡增长讨论的核心变量。"
+      "label": "贸易与物流",
+      "title": "新加坡：新加坡贸易与物流动态：Diplomacy and Law出现贸易、关税或物流相关变化",
+      "body": "适合继续观察后续政策文件、监管公告和市场反应。"
     },
     {
-      "label": "海湾税制",
-      "title": "阿联酋税收程序与自由区规则同步调整",
-      "body": "阿联酋近期修订税收程序法，以加快审计并允许罚款和解，同时发布联邦法令修订税收程序立法；另有新法放宽大陆与金融自由区之间的限制，并涉及2026年社交媒体、税务和法院改革。叠加阿联酋与沙特15%全球最低税的讨论，企业在海湾地区的税务合规和架构安排需持续跟进。"
-    },
-    {
-      "label": "投资与产业",
-      "title": "区块链投资与大型科技投资并行",
-      "body": "新闻列表显示，SHUAA Capital在阿联酋探索基于区块链的投资产品，AWS推进200亿迪拉姆阿联酋投资计划，同时IRH矿业部门面临12亿美元诉讼。数字资产创新、大型科技投资与法律风险同时出现，反映阿联酋相关资本和项目动态值得关注。"
+      "label": "经济政策",
+      "title": "阿联酋：阿联酋经济政策动态：Bloomberg.com出现经济政策相关变化",
+      "body": "适合继续观察后续政策文件、监管公告和市场反应。"
     }
   ],
   "broadcastScript": {
     "anchorName": "岚序",
-    "date": "2026-12-20",
-    "headline": "香港与海湾税制改革提速，新加坡面临贸易与增长考验",
-    "intro": "各位观众大家好，欢迎收看岚序财经。今天是2026年12月20日。接下来为您播报今日亚洲与海湾地区财经要点。",
+    "date": "2026-12-21",
+    "headline": "香港税务与自由区动态：Reuters释放税务与企业落地相关信号",
+    "intro": "各位观众大家好，欢迎收看岚序财经。今天是2026年12月21日。接下来为您播报今日亚洲与海湾地区财经要点。",
     "segments": [
       {
         "title": "今日概览",
-        "text": "本期聚焦香港附带权益及基金税制优惠、新加坡贸易与增长风险，以及阿联酋税收程序与自由区规则调整。"
+        "text": "系统已完成抓取、去重和热度排序。配置 OpenAI API key 后，将自动生成更完整的中文摘要和热点解读。"
       },
       {
-        "title": "香港通过对冲基金与家族办公室附带权益税务优惠",
-        "text": "第1条，香港香港通过对冲基金与家族办公室附带权益税务优惠。香港通过针对对冲基金和家族办公室的附带权益税务优惠安排。影响方面，此举有助于提升香港作为基金及家族办公室枢纽的税务竞争力，具体适用条件仍以法案为准。"
+        "title": "香港税务与自由区动态：Reuters释放税务与企业落地相关信号",
+        "text": "第1条，香港香港税务与自由区动态：Reuters释放税务与企业落地相关信号。这条来自 Reuters 的消息涉及香港的税务与自由区变化，适合继续跟踪其对政策、资本流动和企业决策的影响。原文标题：Hong Kong passes carried interest tax break for hedge funds, family offices影响方面，可能影响企业设立、区域总部选址和跨境税务安排。"
       },
       {
-        "title": "香港通过法案完善基金、家族办公室及附带权益税制",
-        "text": "第2条，香港香港通过法案完善基金、家族办公室及附带权益税制。香港通过法案，以完善基金、家族办公室及附带权益相关税制。影响方面，税制明确性提升，跨境资产管理机构设点及架构安排需关注资格条件和合规要求。"
+        "title": "新加坡贸易与物流动态：Diplomacy and Law出现贸易、关税或物流相关变化",
+        "text": "第2条，新加坡新加坡贸易与物流动态：Diplomacy and Law出现贸易、关税或物流相关变化。这条来自 Diplomacy and Law 的消息涉及新加坡的贸易与物流变化，适合继续跟踪其对政策、资本流动和企业决策的影响。原文标题：Mark Carney Trade Deal With Singapore: Is It Binding, and What About Trump's Tariffs?影响方面，适合继续观察后续政策文件、监管公告和市场反应。"
       },
       {
-        "title": "香港立法者将数字资产纳入基金与家族办公室税务优惠",
-        "text": "第3条，香港香港立法者将数字资产纳入基金与家族办公室税务优惠。香港立法者将数字资产纳入基金和家族办公室可享有的税务优惠范围。影响方面，数字资产投资的税务待遇更趋明确，可能影响资产管理机构和家族办公室的资产配置安排。"
+        "title": "阿联酋经济政策动态：Bloomberg.com出现经济政策相关变化",
+        "text": "第3条，阿联酋阿联酋经济政策动态：Bloomberg.com出现经济政策相关变化。这条来自 Bloomberg.com 的消息涉及阿联酋的经济政策变化，适合继续跟踪其对政策、资本流动和企业决策的影响。原文标题：Goldman, JPMorgan and UBS Deepen UAE Wealth Push Despite War影响方面，适合继续观察后续政策文件、监管公告和市场反应。"
       },
       {
-        "title": "新闻综述：临港跨境数据传输、交易所涉房地产开发商指引及香港基金与家办税务优惠",
-        "text": "第4条，香港新闻综述：临港跨境数据传输、交易所涉房地产开发商指引及香港基金与家办税务优惠。新闻综述涉及临港跨境数据传输、交易所针对房地产开发商的指引，以及香港基金和家族办公室的税务优惠。影响方面，跨境数据、房地产融资指引及香港税务优惠需一并关注，相关规则可能影响跨境投资合规安排。"
+        "title": "海湾国家税务与自由区动态：ESG News释放税务与企业落地相关信号",
+        "text": "第4条，海湾国家海湾国家税务与自由区动态：ESG News释放税务与企业落地相关信号。这条来自 ESG News 的消息涉及海湾国家的税务与自由区变化，适合继续跟踪其对政策、资本流动和企业决策的影响。原文标题：Qatar Central Bank Issues Sustainable Finance Taxonomy Covering Nine Sectors影响方面，可能影响企业设立、区域总部选址和跨境税务安排。"
       },
       {
-        "title": "香港基金、家族办公室与附带权益的优惠税制解读",
-        "text": "第5条，香港香港基金、家族办公室与附带权益的优惠税制解读。文章解读香港面向基金、家族办公室和附带权益的优惠税制。影响方面，为跨境设点提供税制参考，但具体税务安排仍需结合基金架构和适用条件评估。"
+        "title": "香港税务与自由区动态：EY释放税务与企业落地相关信号",
+        "text": "第5条，香港香港税务与自由区动态：EY释放税务与企业落地相关信号。这条来自 EY 的消息涉及香港的税务与自由区变化，适合继续跟踪其对政策、资本流动和企业决策的影响。原文标题：Hong Kong passes bill to enhance tax regimes for funds, family offices and carried interest影响方面，可能影响企业设立、区域总部选址和跨境税务安排。"
       }
     ],
-    "outro": "今日重点，香港与海湾税制改革提速，新加坡面临贸易与增长考验。感谢收看岚序财经，我们明天见。"
+    "outro": "今日重点，香港税务与自由区动态：Reuters释放税务与企业落地相关信号。感谢收看岚序财经，我们明天见。"
   }
 }
